@@ -1,0 +1,15 @@
+{
+  "_comment": "HubSpot deal properties required before a deal may sit in each stage. Internal names = HubSpot property internal names.",
+  "stage_order": ["new_lead", "contacted", "call_done", "term_sheet_sent", "docs_collecting", "lender_review", "approved", "closing", "funded"],
+  "required": {
+    "new_lead":        ["borrower_name", "email", "lead_source"],
+    "contacted":       ["phone", "loan_type"],
+    "call_done":       ["property_address", "amount", "purchase_price", "arv"],
+    "term_sheet_sent": ["term_sheet_sent_date", "rehab_budget"],
+    "docs_collecting": ["entity_name"],
+    "lender_review":   ["lender_name", "submitted_date"],
+    "approved":        ["lender_approval_date"],
+    "closing":         ["closedate", "title_company"],
+    "funded":          ["funded_date", "funded_amount"]
+  }
+}

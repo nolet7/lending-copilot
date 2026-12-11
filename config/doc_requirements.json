@@ -1,0 +1,33 @@
+{
+  "_comment": "Borrower request list + submission package requirements. max_age_days: older docs are flagged stale.",
+  "fix_flip": [
+    {"key": "purchase_contract", "name": "Signed purchase contract (all addenda)",        "from": "borrower", "max_age_days": null},
+    {"key": "scope_of_work",     "name": "Scope of work / line-item rehab budget",       "from": "borrower", "max_age_days": null},
+    {"key": "entity_docs",       "name": "Entity docs: articles, operating agreement, EIN", "from": "borrower", "max_age_days": null},
+    {"key": "photo_id",          "name": "Government photo ID (each guarantor)",         "from": "borrower", "max_age_days": null},
+    {"key": "bank_statements",   "name": "Last 2 months bank statements (liquidity)",    "from": "borrower", "max_age_days": 60},
+    {"key": "track_record",      "name": "Track record / REO schedule (24 months)",      "from": "borrower", "max_age_days": 90},
+    {"key": "credit_auth",       "name": "Signed credit authorization",                  "from": "borrower", "max_age_days": 90},
+    {"key": "insurance_binder",  "name": "Insurance binder (builder's risk / vacant)",    "from": "borrower", "max_age_days": null},
+    {"key": "term_sheet_signed", "name": "Signed term sheet",                            "from": "borrower", "max_age_days": null},
+    {"key": "title_commitment",  "name": "Title commitment",                             "from": "title",    "max_age_days": 90},
+    {"key": "appraisal",         "name": "Appraisal / BPO (as-is and ARV)",              "from": "lender",   "max_age_days": 120}
+  ],
+  "ground_up": [
+    {"key": "purchase_contract", "name": "Land purchase contract or deed (if owned)",    "from": "borrower", "max_age_days": null},
+    {"key": "plans_permits",     "name": "Approved plans and building permits",          "from": "borrower", "max_age_days": null},
+    {"key": "construction_budget","name": "Line-item construction budget",               "from": "borrower", "max_age_days": null},
+    {"key": "gc_contract",       "name": "GC contract, license and insurance",           "from": "borrower", "max_age_days": null},
+    {"key": "build_schedule",    "name": "Construction schedule / draw schedule",        "from": "borrower", "max_age_days": null},
+    {"key": "entity_docs",       "name": "Entity docs: articles, operating agreement, EIN", "from": "borrower", "max_age_days": null},
+    {"key": "photo_id",          "name": "Government photo ID (each guarantor)",         "from": "borrower", "max_age_days": null},
+    {"key": "bank_statements",   "name": "Last 2 months bank statements (liquidity)",    "from": "borrower", "max_age_days": 60},
+    {"key": "track_record",      "name": "Construction track record (24 months)",        "from": "borrower", "max_age_days": 90},
+    {"key": "credit_auth",       "name": "Signed credit authorization",                  "from": "borrower", "max_age_days": 90},
+    {"key": "insurance_binder",  "name": "Builder's risk insurance binder",              "from": "borrower", "max_age_days": null},
+    {"key": "survey",            "name": "Survey / site plan",                           "from": "borrower", "max_age_days": null},
+    {"key": "term_sheet_signed", "name": "Signed term sheet",                            "from": "borrower", "max_age_days": null},
+    {"key": "title_commitment",  "name": "Title commitment",                             "from": "title",    "max_age_days": 90},
+    {"key": "appraisal",         "name": "Appraisal (as-is land + as-completed)",        "from": "lender",   "max_age_days": 120}
+  ]
+}

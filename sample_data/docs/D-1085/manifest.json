@@ -1,0 +1,55 @@
+{
+ "deal_id": "D-1085",
+ "files": [
+  {
+   "doc_key": "purchase_contract",
+   "filename": "purchase_contract.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "scope_of_work",
+   "filename": "scope_of_work.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "entity_docs",
+   "filename": "entity_docs.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "photo_id",
+   "filename": "photo_id.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "bank_statements",
+   "filename": "bank_statements.pdf",
+   "doc_date": "2026-09-20"
+  },
+  {
+   "doc_key": "track_record",
+   "filename": "track_record.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "credit_auth",
+   "filename": "credit_auth.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "term_sheet_signed",
+   "filename": "term_sheet_signed.pdf",
+   "doc_date": "2026-11-06"
+  },
+  {
+   "doc_key": "title_commitment",
+   "filename": "title_commitment.pdf",
+   "doc_date": "2026-11-28"
+  },
+  {
+   "doc_key": "appraisal",
+   "filename": "appraisal.pdf",
+   "doc_date": "2026-11-30"
+  }
+ ]
+}

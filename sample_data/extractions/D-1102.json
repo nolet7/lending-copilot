@@ -1,0 +1,29 @@
+{
+  "deal_id": "D-1102",
+  "transcript": "D-1102_tasha_morgan_2026-12-10.txt",
+  "summary": "Experienced flipper (6 in 24 months) buying a 3/2 SFR in SW Atlanta at $285K, $95K rehab, $510K ARV. Wants $342K, 12 months, closing Jan 15. Exit is a retail sale. Asked about rate; told pricing comes in the term sheet.",
+  "tasks": [
+    {"title": "Send term sheet to Tasha Morgan", "due": "2026-12-11"},
+    {"title": "Send borrower request list", "due": "2026-12-10"},
+    {"title": "Review scope of work when it arrives", "due": "2026-12-12"}
+  ],
+  "received_docs": ["purchase_contract"],
+  "borrower_promised": ["scope_of_work", "entity_docs"],
+  "fields": {
+    "borrower_name":     {"value": "Tasha Morgan", "quote": "Speakers: Jordan Reyes, Tasha Morgan"},
+    "entity_name":       {"value": "Morgan Property Group LLC", "quote": "I'm buying it through Morgan Property Group LLC."},
+    "property_address":  {"value": "412 Oakridge Drive, Atlanta, GA 30310", "quote": "It's 412 Oakridge Drive, Atlanta, Georgia 30310."},
+    "property_type":     {"value": "Single family (3 bed / 2 bath)", "quote": "Single family, three bed two bath"},
+    "loan_purpose":      {"value": "Purchase", "quote": "It's under contract. Purchase price is $285,000"},
+    "purchase_price":    {"value": 285000, "quote": "Purchase price is $285,000"},
+    "rehab_budget":      {"value": 95000, "quote": "Rehab budget is $95,000."},
+    "arv":               {"value": 510000, "quote": "the ARV is $510,000"},
+    "requested_amount":  {"value": 342000, "quote": "I'm asking for $342,000 total"},
+    "term_months":       {"value": 12, "quote": "12 months should be plenty."},
+    "experience_count":  {"value": 6, "quote": "I've completed 6 flips in the last two years"},
+    "target_close_date": {"value": "2027-01-15", "quote": "Closing is set for January 15, 2027."},
+    "exit_strategy":     {"value": "Sell (list with agent)", "quote": "My plan is to sell it, I'll list it with my agent"},
+    "stated_fico":       {"value": 720, "quote": "Last time I checked it was around 720."},
+    "interest_rate":     {"value": null, "quote": ""}
+  }
+}

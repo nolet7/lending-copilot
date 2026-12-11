@@ -1,0 +1,4994 @@
+[
+ {
+  "id": "D-1000",
+  "created": "2026-10-30T10:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Victor Baker",
+   "email": "victor.baker@example.com",
+   "phone": "(555) 259-9313",
+   "entity": "Baker Properties LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "1508 Hillcrest Ct, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "New construction"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 430000,
+  "rehab_budget": 310000,
+  "arv": 1020000.0,
+  "amount": 697000.0,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-03"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-17"
+  },
+  "crm": {
+   "borrower_name": "Victor Baker",
+   "email": "victor.baker@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 259-9313",
+   "loan_type": "ground_up",
+   "property_address": "1508 Hillcrest Ct, Indianapolis, IN",
+   "amount": 697000.0,
+   "purchase_price": 430000,
+   "arv": 1020000.0
+  }
+ },
+ {
+  "id": "D-1001",
+  "created": "2026-12-03T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Monica Baker",
+   "email": "monica.baker@example.com",
+   "phone": "(555) 496-7867",
+   "entity": "Baker Properties LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "9453 Elm Dr, Kansas City, MO",
+   "city": "Kansas City",
+   "state": "MO",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 115000,
+  "rehab_budget": 110000,
+  "arv": 350000.0,
+  "amount": 214000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-03"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-03"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-05"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-05"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-15"
+  },
+  "crm": {
+   "borrower_name": "Monica Baker",
+   "email": "monica.baker@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 496-7867",
+   "loan_type": "fix_flip",
+   "property_address": "9453 Elm Dr, Kansas City, MO",
+   "amount": 214000.0,
+   "purchase_price": 115000,
+   "arv": 350000.0,
+   "term_sheet_sent_date": "2026-12-05",
+   "rehab_budget": 110000
+  }
+ },
+ {
+  "id": "D-1002",
+  "created": "2026-09-14T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Zack Kowalski",
+   "email": "zack.kowalski@example.com",
+   "phone": "(555) 384-4999",
+   "entity": "Kowalski Holdings LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "8704 Park Pl, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 380000,
+  "rehab_budget": 80000,
+  "arv": 620000.0,
+  "amount": 422000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-14"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-15"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-16"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-09-27"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-09"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-10-23"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-04"
+   }
+  ],
+  "closedate": "2026-10-31",
+  "funded_amount": 422000.0,
+  "crm": {
+   "borrower_name": "Zack Kowalski",
+   "email": "zack.kowalski@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 384-4999",
+   "loan_type": "fix_flip",
+   "property_address": "8704 Park Pl, Indianapolis, IN",
+   "amount": 422000.0,
+   "purchase_price": 380000,
+   "arv": 620000.0,
+   "term_sheet_sent_date": "2026-09-19",
+   "rehab_budget": 80000,
+   "entity_name": "Kowalski Holdings LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-10-09",
+   "lender_approval_date": "2026-10-18",
+   "closedate": "2026-10-31",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-04",
+   "funded_amount": 422000.0
+  }
+ },
+ {
+  "id": "D-1003",
+  "created": "2026-10-13T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Imani Price",
+   "email": "imani.price@example.com",
+   "phone": "(555) 517-8301",
+   "entity": "Price Capital LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "5785 Maple Ave, Charlotte, NC",
+   "city": "Charlotte",
+   "state": "NC",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 130000,
+  "rehab_budget": 30000,
+  "arv": 240000.0,
+  "amount": 147000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-13"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-14"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-15"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-21"
+   }
+  ],
+  "lost_reason": "unresponsive",
+  "crm": {
+   "borrower_name": "Imani Price",
+   "email": "imani.price@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 517-8301",
+   "loan_type": "fix_flip",
+   "property_address": "5785 Maple Ave, Charlotte, NC",
+   "amount": 147000.0,
+   "purchase_price": 130000,
+   "arv": 240000.0,
+   "term_sheet_sent_date": "2026-10-16",
+   "rehab_budget": 30000
+  }
+ },
+ {
+  "id": "D-1004",
+  "created": "2026-11-30T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Monica Stone",
+   "email": "monica.stone@example.com",
+   "phone": "(555) 763-5561",
+   "entity": "Stone Homes LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "6333 Cedar Ln, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 175000,
+  "rehab_budget": 155000,
+  "arv": 460000.0,
+  "amount": 312000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-02"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-02"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-12-07"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Monica Stone",
+   "email": "monica.stone@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 763-5561",
+   "loan_type": "fix_flip",
+   "property_address": "6333 Cedar Ln, Nashville, TN",
+   "amount": 312000.0,
+   "purchase_price": 175000,
+   "arv": 460000.0,
+   "term_sheet_sent_date": "2026-12-02",
+   "rehab_budget": 155000,
+   "entity_name": "Stone Homes LLC"
+  }
+ },
+ {
+  "id": "D-1005",
+  "created": "2026-10-18T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Tia Tran",
+   "email": "tia.tran@example.com",
+   "phone": "(555) 832-1884",
+   "entity": "Tran Homes LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "6621 Hillcrest Ct, Cleveland, OH",
+   "city": "Cleveland",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 170000,
+  "rehab_budget": 135000,
+  "arv": 470000.0,
+  "amount": 288000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-22"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-22"
+   }
+  ],
+  "lost_reason": "went with another lender",
+  "crm": {
+   "borrower_name": "Tia Tran",
+   "email": "tia.tran@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 832-1884",
+   "loan_type": "fix_flip",
+   "property_address": "6621 Hillcrest Ct, Cleveland, OH",
+   "amount": 288000.0,
+   "purchase_price": 170000,
+   "arv": 470000.0
+  }
+ },
+ {
+  "id": "D-1006",
+  "created": "2026-10-28T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Dana Adams",
+   "email": "dana.adams@example.com",
+   "phone": "(555) 828-1417",
+   "entity": "Adams Holdings LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "6264 Pine Ridge Rd, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 430000,
+  "rehab_budget": 40000,
+  "arv": 740000.0,
+  "amount": 427000.0,
+  "lender_name": null,
+  "stage": "new_lead",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-28"
+   }
+  ],
+  "next_step": {
+   "title": "first call",
+   "due": "2026-12-15"
+  },
+  "crm": {
+   "borrower_name": "Dana Adams",
+   "email": "dana.adams@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 828-1417",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1007",
+  "created": "2026-11-25T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Olu Price",
+   "email": "olu.price@example.com",
+   "phone": "(555) 550-5337",
+   "entity": "Price Homes LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "8559 Maple Ave, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 140000,
+  "rehab_budget": 45000,
+  "arv": 240000.0,
+  "amount": 168000.0,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-25"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-27"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-09"
+  },
+  "crm": {
+   "borrower_name": "Olu Price",
+   "email": "olu.price@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 550-5337",
+   "loan_type": "fix_flip",
+   "property_address": "8559 Maple Ave, Nashville, TN",
+   "amount": 168000.0,
+   "purchase_price": 140000,
+   "arv": 240000.0
+  }
+ },
+ {
+  "id": "D-1008",
+  "created": "2026-09-12T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Lamar Foster",
+   "email": "lamar.foster@example.com",
+   "phone": "(555) 714-6401",
+   "entity": "Foster Properties LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "4022 Hillcrest Ct, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 230000,
+  "rehab_budget": 110000,
+  "arv": 490000.0,
+  "amount": 317000.0,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-12"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-12"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-16"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-15"
+  },
+  "crm": {
+   "borrower_name": "Lamar Foster",
+   "email": "lamar.foster@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 714-6401",
+   "loan_type": "fix_flip",
+   "property_address": "4022 Hillcrest Ct, Columbus, OH",
+   "amount": 317000.0,
+   "purchase_price": 230000,
+   "arv": 490000.0
+  }
+ },
+ {
+  "id": "D-1009",
+  "created": "2026-11-07T11:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Lamar Owens",
+   "email": "lamar.owens@example.com",
+   "phone": "(555) 304-4716",
+   "entity": "Owens Homes LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "5633 Cedar Ln, Kansas City, MO",
+   "city": "Kansas City",
+   "state": "MO",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 310000,
+  "rehab_budget": 80000,
+  "arv": 500000.0,
+  "amount": 350000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-10"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-10"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-11"
+  },
+  "crm": {
+   "borrower_name": "Lamar Owens",
+   "email": "lamar.owens@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 304-4716",
+   "loan_type": "fix_flip",
+   "property_address": "5633 Cedar Ln, Kansas City, MO",
+   "amount": 350000.0,
+   "purchase_price": 310000,
+   "arv": 500000.0,
+   "term_sheet_sent_date": "2026-11-10",
+   "rehab_budget": 80000
+  }
+ },
+ {
+  "id": "D-1010",
+  "created": "2026-10-10T10:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Victor Kowalski",
+   "email": "victor.kowalski@example.com",
+   "phone": "(555) 286-3602",
+   "entity": "Kowalski Properties LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "551 Pine Ridge Rd, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "New construction"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 340000,
+  "rehab_budget": 540000,
+  "arv": 1220000.0,
+  "amount": 846000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-10"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-11"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-13"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-24"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-06"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-16"
+  },
+  "crm": {
+   "borrower_name": "Victor Kowalski",
+   "email": "victor.kowalski@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 286-3602",
+   "loan_type": "ground_up",
+   "property_address": "551 Pine Ridge Rd, Indianapolis, IN",
+   "amount": 846000.0,
+   "purchase_price": 340000,
+   "arv": 1220000.0,
+   "term_sheet_sent_date": "2026-10-16",
+   "rehab_budget": 540000,
+   "entity_name": "Kowalski Properties LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-11-06"
+  }
+ },
+ {
+  "id": "D-1011",
+  "created": "2026-11-23T14:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Adams",
+   "email": "grant.adams@example.com",
+   "phone": "(555) 800-6341",
+   "entity": "Adams Capital LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "2247 Maple Ave, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 275000,
+  "rehab_budget": 105000,
+  "arv": 510000.0,
+  "amount": 352000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-24"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-28"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-29"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Grant Adams",
+   "email": "grant.adams@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 800-6341",
+   "loan_type": "fix_flip",
+   "property_address": "2247 Maple Ave, Dallas, TX",
+   "amount": 352000.0,
+   "purchase_price": 275000,
+   "arv": 510000.0,
+   "term_sheet_sent_date": "2026-11-29",
+   "rehab_budget": 105000
+  }
+ },
+ {
+  "id": "D-1012",
+  "created": "2026-09-24T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Fiona Evans",
+   "email": "fiona.evans@example.com",
+   "phone": "(555) 898-9492",
+   "entity": "Evans Homes LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "9279 Maple Ave, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 165000,
+  "rehab_budget": 110000,
+  "arv": 350000.0,
+  "amount": 245000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-24"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-24"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-25"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-25"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-09-29"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-11"
+  },
+  "crm": {
+   "borrower_name": "Fiona Evans",
+   "email": "fiona.evans@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 898-9492",
+   "loan_type": "fix_flip",
+   "property_address": "9279 Maple Ave, Tampa, FL",
+   "amount": 245000.0,
+   "purchase_price": 165000,
+   "arv": 350000.0,
+   "term_sheet_sent_date": "2026-09-25",
+   "rehab_budget": 110000,
+   "entity_name": "Evans Homes LLC"
+  }
+ },
+ {
+  "id": "D-1013",
+  "created": "2026-09-13T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Quinn Stone",
+   "email": "quinn.stone@example.com",
+   "phone": "(555) 465-4319",
+   "entity": "Stone Homes LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "6926 Oak St, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 410000,
+  "rehab_budget": 60000,
+  "arv": 700000.0,
+  "amount": 429000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-13"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-14"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-16"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-17"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-09-21"
+   }
+  ],
+  "lost_reason": "pricing",
+  "crm": {
+   "borrower_name": "Quinn Stone",
+   "email": "quinn.stone@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 465-4319",
+   "loan_type": "fix_flip",
+   "property_address": "6926 Oak St, Nashville, TN",
+   "amount": 429000.0,
+   "purchase_price": 410000,
+   "arv": 700000.0,
+   "term_sheet_sent_date": "2026-09-17",
+   "rehab_budget": 60000
+  }
+ },
+ {
+  "id": "D-1014",
+  "created": "2026-11-22T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Olu Hughes",
+   "email": "olu.hughes@example.com",
+   "phone": "(555) 366-4665",
+   "entity": "Hughes Properties LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "8547 Hillcrest Ct, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 150000,
+  "rehab_budget": 85000,
+  "arv": 370000.0,
+  "amount": 220000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-22"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-28"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-12-08"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Olu Hughes",
+   "email": "olu.hughes@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 366-4665",
+   "loan_type": "fix_flip",
+   "property_address": "8547 Hillcrest Ct, Tampa, FL",
+   "amount": 220000.0,
+   "purchase_price": 150000,
+   "arv": 370000.0,
+   "term_sheet_sent_date": "2026-11-28",
+   "rehab_budget": 85000,
+   "entity_name": "Hughes Properties LLC"
+  }
+ },
+ {
+  "id": "D-1015",
+  "created": "2026-10-29T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Jamal Ramirez",
+   "email": "jamal.ramirez@example.com",
+   "phone": "(555) 307-2377",
+   "entity": "Ramirez Capital LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "748 Pine Ridge Rd, Kansas City, MO",
+   "city": "Kansas City",
+   "state": "MO",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 160000,
+  "rehab_budget": 150000,
+  "arv": 410000.0,
+  "amount": 287000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-29"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-29"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-01"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-04"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-08"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-15"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Jamal Ramirez",
+   "email": "jamal.ramirez@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 307-2377",
+   "loan_type": "fix_flip",
+   "property_address": "748 Pine Ridge Rd, Kansas City, MO",
+   "amount": 287000.0,
+   "purchase_price": 160000,
+   "arv": 410000.0,
+   "term_sheet_sent_date": "2026-11-04",
+   "rehab_budget": 150000,
+   "entity_name": "Ramirez Capital LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-11-15"
+  }
+ },
+ {
+  "id": "D-1016",
+  "created": "2026-11-30T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Carlos Ibarra",
+   "email": "carlos.ibarra@example.com",
+   "phone": "(555) 766-7844",
+   "entity": "Ibarra Capital LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "807 Ridgeway Dr, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 380000,
+  "rehab_budget": 25000,
+  "arv": 550000.0,
+  "amount": 367000.0,
+  "lender_name": null,
+  "stage": "new_lead",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-30"
+   }
+  ],
+  "next_step": {
+   "title": "first call",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Carlos Ibarra",
+   "email": "carlos.ibarra@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 766-7844",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1017",
+  "created": "2026-11-07T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Jensen",
+   "email": "grant.jensen@example.com",
+   "phone": "(555) 656-9193",
+   "entity": "Jensen Properties LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "5785 Maple Ave, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 425000,
+  "rehab_budget": 145000,
+  "arv": 750000.0,
+  "amount": 525000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-09"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-11-10"
+   }
+  ],
+  "lost_reason": "unresponsive",
+  "crm": {
+   "borrower_name": "Grant Jensen",
+   "email": "grant.jensen@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 656-9193",
+   "loan_type": "fix_flip",
+   "property_address": "5785 Maple Ave, Tampa, FL",
+   "amount": 525000.0,
+   "purchase_price": 425000,
+   "arv": 750000.0
+  }
+ },
+ {
+  "id": "D-1018",
+  "created": "2026-09-17T15:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Monica Ramirez",
+   "email": "monica.ramirez@example.com",
+   "phone": "(555) 923-3289",
+   "entity": "Ramirez Homes LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "991 Pine Ridge Rd, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 225000,
+  "rehab_budget": 60000,
+  "arv": 390000.0,
+  "amount": 262000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-17"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-17"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-20"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Monica Ramirez",
+   "email": "monica.ramirez@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 923-3289",
+   "loan_type": "fix_flip",
+   "property_address": "991 Pine Ridge Rd, Columbus, OH",
+   "amount": 262000.0,
+   "purchase_price": 225000,
+   "arv": 390000.0,
+   "term_sheet_sent_date": "2026-09-20",
+   "rehab_budget": 60000
+  }
+ },
+ {
+  "id": "D-1019",
+  "created": "2026-09-25T11:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Brianna Owens",
+   "email": "brianna.owens@example.com",
+   "phone": "(555) 572-6389",
+   "entity": "Owens Capital LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "664 Elm Dr, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "New construction"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 260000,
+  "rehab_budget": 530000,
+  "arv": 990000.0,
+  "amount": 693000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-25"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-02"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-08"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-13"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-10-17"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-10-29"
+   }
+  ],
+  "closedate": "2026-10-27",
+  "funded_amount": 693000.0,
+  "crm": {
+   "borrower_name": "Brianna Owens",
+   "email": "brianna.owens@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 572-6389",
+   "loan_type": "ground_up",
+   "property_address": "664 Elm Dr, Phoenix, AZ",
+   "amount": 693000.0,
+   "purchase_price": 260000,
+   "arv": 990000.0,
+   "term_sheet_sent_date": "2026-10-02",
+   "rehab_budget": 530000,
+   "entity_name": "Owens Capital LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-10-13",
+   "lender_approval_date": "2026-10-17",
+   "closedate": "2026-10-27",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-10-29",
+   "funded_amount": 693000.0
+  }
+ },
+ {
+  "id": "D-1020",
+  "created": "2026-11-30T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Zack Evans",
+   "email": "zack.evans@example.com",
+   "phone": "(555) 937-9096",
+   "entity": "Evans Properties LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "2471 Maple Ave, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 470000,
+  "rehab_budget": 85000,
+  "arv": 840000.0,
+  "amount": 508000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-01"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-16"
+  },
+  "crm": {
+   "borrower_name": "Zack Evans",
+   "email": "zack.evans@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 937-9096",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1021",
+  "created": "2026-09-29T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Sean Walsh",
+   "email": "sean.walsh@example.com",
+   "phone": "(555) 242-3180",
+   "entity": "Walsh Capital LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "6270 Park Pl, Birmingham, AL",
+   "city": "Birmingham",
+   "state": "AL",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 500000,
+  "rehab_budget": 60000,
+  "arv": 720000.0,
+  "amount": 504000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-01"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-01"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-05"
+   }
+  ],
+  "lost_reason": "didn't meet guidelines",
+  "crm": {
+   "borrower_name": "Sean Walsh",
+   "email": "sean.walsh@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 242-3180",
+   "loan_type": "fix_flip",
+   "property_address": "6270 Park Pl, Birmingham, AL",
+   "amount": 504000.0,
+   "purchase_price": 500000,
+   "arv": 720000.0,
+   "term_sheet_sent_date": "2026-10-01",
+   "rehab_budget": 60000
+  }
+ },
+ {
+  "id": "D-1022",
+  "created": "2026-11-29T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Carlos Price",
+   "email": "carlos.price@example.com",
+   "phone": "(555) 974-4362",
+   "entity": "Price Properties LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "8192 Hillcrest Ct, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 135000,
+  "rehab_budget": 65000,
+  "arv": 270000.0,
+  "amount": 186000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-29"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-03"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-04"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-12-09"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-17"
+  },
+  "crm": {
+   "borrower_name": "Carlos Price",
+   "email": "carlos.price@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 974-4362",
+   "loan_type": "fix_flip",
+   "property_address": "8192 Hillcrest Ct, Columbus, OH",
+   "amount": 186000.0,
+   "purchase_price": 135000,
+   "arv": 270000.0,
+   "term_sheet_sent_date": "2026-12-04",
+   "rehab_budget": 65000,
+   "entity_name": "Price Properties LLC"
+  }
+ },
+ {
+  "id": "D-1023",
+  "created": "2026-09-29T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Paige Baker",
+   "email": "paige.baker@example.com",
+   "phone": "(555) 701-5765",
+   "entity": "Baker Capital LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "7733 Park Pl, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 150000,
+  "rehab_budget": 135000,
+  "arv": 380000.0,
+  "amount": 266000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-09-30"
+   }
+  ],
+  "lost_reason": "unresponsive",
+  "crm": {
+   "borrower_name": "Paige Baker",
+   "email": "paige.baker@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 701-5765",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1024",
+  "created": "2026-12-01T16:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Imani Mensah",
+   "email": "imani.mensah@example.com",
+   "phone": "(555) 345-9586",
+   "entity": "Mensah Capital LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "2272 Ridgeway Dr, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "New construction"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 220000,
+  "rehab_budget": 290000,
+  "arv": 740000.0,
+  "amount": 488000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-01"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-01"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-03"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-06"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-08"
+  },
+  "crm": {
+   "borrower_name": "Imani Mensah",
+   "email": "imani.mensah@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 345-9586",
+   "loan_type": "ground_up",
+   "property_address": "2272 Ridgeway Dr, Nashville, TN",
+   "amount": 488000.0,
+   "purchase_price": 220000,
+   "arv": 740000.0,
+   "term_sheet_sent_date": "2026-12-06",
+   "rehab_budget": 290000
+  }
+ },
+ {
+  "id": "D-1025",
+  "created": "2026-10-09T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Monica Jensen",
+   "email": "monica.jensen@example.com",
+   "phone": "(555) 323-6428",
+   "entity": "Jensen Holdings LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "5642 Hillcrest Ct, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 355000,
+  "rehab_budget": 80000,
+  "arv": 600000.0,
+  "amount": 400000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-09"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-09"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-12"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-12"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-01"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-09"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-17"
+   }
+  ],
+  "closedate": "2026-11-14",
+  "funded_amount": 400000.0,
+  "crm": {
+   "borrower_name": "Monica Jensen",
+   "email": "monica.jensen@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 323-6428",
+   "loan_type": "fix_flip",
+   "property_address": "5642 Hillcrest Ct, Nashville, TN",
+   "amount": 400000.0,
+   "purchase_price": 355000,
+   "arv": 600000.0,
+   "term_sheet_sent_date": "2026-10-12",
+   "rehab_budget": 80000,
+   "entity_name": "Jensen Holdings LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-10-27",
+   "lender_approval_date": "2026-11-01",
+   "closedate": "2026-11-14",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-17",
+   "funded_amount": 400000.0
+  }
+ },
+ {
+  "id": "D-1026",
+  "created": "2026-10-16T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Lopez",
+   "email": "grant.lopez@example.com",
+   "phone": "(555) 846-7554",
+   "entity": "Lopez Properties LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "910 Hillcrest Ct, Cleveland, OH",
+   "city": "Cleveland",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 360000,
+  "rehab_budget": 25000,
+  "arv": 590000.0,
+  "amount": 349000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-19"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-29"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-13"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-24"
+   }
+  ],
+  "closedate": "2026-11-27",
+  "funded_amount": 349000.0,
+  "crm": {
+   "borrower_name": "Grant Lopez",
+   "email": "grant.lopez@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 846-7554",
+   "loan_type": "fix_flip",
+   "property_address": "910 Hillcrest Ct, Cleveland, OH",
+   "amount": 349000.0,
+   "purchase_price": 360000,
+   "arv": 590000.0,
+   "term_sheet_sent_date": "2026-10-20",
+   "rehab_budget": 25000,
+   "entity_name": "Lopez Properties LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-07",
+   "lender_approval_date": "2026-11-13",
+   "closedate": "2026-11-27",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-24",
+   "funded_amount": 349000.0
+  }
+ },
+ {
+  "id": "D-1027",
+  "created": "2026-11-20T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Quinn Price",
+   "email": "quinn.price@example.com",
+   "phone": "(555) 660-8002",
+   "entity": "Price Properties LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "4099 Oak St, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 375000,
+  "rehab_budget": 75000,
+  "arv": 720000.0,
+  "amount": 412000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-20"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-21"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-24"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-26"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Quinn Price",
+   "email": "quinn.price@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 660-8002",
+   "loan_type": "fix_flip",
+   "property_address": "4099 Oak St, Dallas, TX",
+   "amount": 412000.0,
+   "purchase_price": 375000,
+   "arv": 720000.0,
+   "term_sheet_sent_date": "2026-11-26",
+   "rehab_budget": 75000
+  }
+ },
+ {
+  "id": "D-1028",
+  "created": "2026-10-22T14:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Mensah",
+   "email": "grant.mensah@example.com",
+   "phone": "(555) 568-3062",
+   "entity": "Mensah Properties LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "4540 Cedar Ln, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 125000,
+  "rehab_budget": 100000,
+  "arv": 300000.0,
+  "amount": 210000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-22"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-23"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-08"
+  },
+  "crm": {
+   "borrower_name": "Grant Mensah",
+   "email": "grant.mensah@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 568-3062",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1029",
+  "created": "2026-11-24T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Xavier Price",
+   "email": "xavier.price@example.com",
+   "phone": "(555) 740-8670",
+   "entity": "Price Homes LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "1886 Cedar Ln, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 400000,
+  "rehab_budget": 25000,
+  "arv": 540000.0,
+  "amount": 378000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-24"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-24"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-15"
+  },
+  "crm": {
+   "borrower_name": "Xavier Price",
+   "email": "xavier.price@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 740-8670",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1030",
+  "created": "2026-11-30T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Andre Evans",
+   "email": "andre.evans@example.com",
+   "phone": "(555) 331-5125",
+   "entity": "Evans Homes LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "1729 Oak St, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 110000,
+  "rehab_budget": 125000,
+  "arv": 350000.0,
+  "amount": 224000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-02"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-02"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Andre Evans",
+   "email": "andre.evans@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 331-5125",
+   "loan_type": "fix_flip",
+   "property_address": "1729 Oak St, Atlanta, GA",
+   "amount": 224000.0,
+   "purchase_price": 110000,
+   "arv": 350000.0,
+   "term_sheet_sent_date": "2026-12-02",
+   "rehab_budget": 125000
+  }
+ },
+ {
+  "id": "D-1031",
+  "created": "2026-10-31T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Paige Ramirez",
+   "email": "paige.ramirez@example.com",
+   "phone": "(555) 921-6036",
+   "entity": "Ramirez Holdings LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "3280 Park Pl, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 245000,
+  "rehab_budget": 25000,
+  "arv": 430000.0,
+  "amount": 246000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-31"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-01"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-03"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-05"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-08"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-19"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-28"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-12-04"
+   }
+  ],
+  "closedate": "2026-12-09",
+  "funded_amount": 246000.0,
+  "crm": {
+   "borrower_name": "Paige Ramirez",
+   "email": "paige.ramirez@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 921-6036",
+   "loan_type": "fix_flip",
+   "property_address": "3280 Park Pl, Dallas, TX",
+   "amount": 246000.0,
+   "purchase_price": 245000,
+   "arv": 430000.0,
+   "term_sheet_sent_date": "2026-11-05",
+   "rehab_budget": 25000,
+   "entity_name": "Ramirez Holdings LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-19",
+   "lender_approval_date": "2026-11-23",
+   "closedate": "2026-12-09",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-12-04",
+   "funded_amount": 246000.0
+  }
+ },
+ {
+  "id": "D-1032",
+  "created": "2026-11-15T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Hector Owens",
+   "email": "hector.owens@example.com",
+   "phone": "(555) 707-4068",
+   "entity": "Owens Properties LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "6932 Maple Ave, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 275000,
+  "rehab_budget": 40000,
+  "arv": 500000.0,
+  "amount": 288000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-16"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-17"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-20"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-13"
+  },
+  "crm": {
+   "borrower_name": "Hector Owens",
+   "email": "hector.owens@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 707-4068",
+   "loan_type": "fix_flip",
+   "property_address": "6932 Maple Ave, Dallas, TX",
+   "amount": 288000.0,
+   "purchase_price": 275000,
+   "arv": 500000.0,
+   "term_sheet_sent_date": "2026-11-17",
+   "rehab_budget": 40000,
+   "entity_name": "Owens Properties LLC"
+  }
+ },
+ {
+  "id": "D-1033",
+  "created": "2026-11-26T09:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Keisha Gupta",
+   "email": "keisha.gupta@example.com",
+   "phone": "(555) 880-7203",
+   "entity": "Gupta Capital LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "7348 Pine Ridge Rd, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "New construction"
+  },
+  "lead_source": "website form",
+  "purchase_price": 425000,
+  "rehab_budget": 540000,
+  "arv": 1220000.0,
+  "amount": 854000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-27"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-27"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-12-03"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Keisha Gupta",
+   "email": "keisha.gupta@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 880-7203",
+   "loan_type": "ground_up",
+   "property_address": "7348 Pine Ridge Rd, Tampa, FL",
+   "amount": 854000.0,
+   "purchase_price": 425000,
+   "arv": 1220000.0,
+   "term_sheet_sent_date": "2026-11-27",
+   "rehab_budget": 540000,
+   "entity_name": "Gupta Capital LLC"
+  }
+ },
+ {
+  "id": "D-1034",
+  "created": "2026-11-29T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Lopez",
+   "email": "grant.lopez@example.com",
+   "phone": "(555) 955-8774",
+   "entity": "Lopez Holdings LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "4163 Hillcrest Ct, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 375000,
+  "rehab_budget": 55000,
+  "arv": 590000.0,
+  "amount": 392000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-29"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-01"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-12-01"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-13"
+  },
+  "crm": {
+   "borrower_name": "Grant Lopez",
+   "email": "grant.lopez@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 955-8774",
+   "loan_type": "fix_flip",
+   "property_address": "4163 Hillcrest Ct, Nashville, TN",
+   "amount": 392000.0,
+   "purchase_price": 375000,
+   "arv": 590000.0,
+   "term_sheet_sent_date": "2026-12-01",
+   "rehab_budget": 55000
+  }
+ },
+ {
+  "id": "D-1035",
+  "created": "2026-10-25T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Tia Baker",
+   "email": "tia.baker@example.com",
+   "phone": "(555) 938-2070",
+   "entity": "Baker Holdings LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "1857 Park Pl, Cleveland, OH",
+   "city": "Cleveland",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 290000,
+  "rehab_budget": 65000,
+  "arv": 480000.0,
+  "amount": 326000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-25"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-26"
+   }
+  ],
+  "lost_reason": "pricing",
+  "crm": {
+   "borrower_name": "Tia Baker",
+   "email": "tia.baker@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 938-2070",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1036",
+  "created": "2026-10-16T15:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Paige Foster",
+   "email": "paige.foster@example.com",
+   "phone": "(555) 821-4868",
+   "entity": "Foster Capital LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "7649 Lakeview Blvd, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "New construction"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 280000,
+  "rehab_budget": 690000,
+  "arv": 1470000.0,
+  "amount": 942000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-21"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-24"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-06"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-11-09"
+   }
+  ],
+  "lost_reason": "went with another lender",
+  "crm": {
+   "borrower_name": "Paige Foster",
+   "email": "paige.foster@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 821-4868",
+   "loan_type": "ground_up",
+   "property_address": "7649 Lakeview Blvd, Tampa, FL",
+   "amount": 942000.0,
+   "purchase_price": 280000,
+   "arv": 1470000.0,
+   "term_sheet_sent_date": "2026-10-21",
+   "rehab_budget": 690000,
+   "entity_name": "Foster Capital LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-06"
+  }
+ },
+ {
+  "id": "D-1037",
+  "created": "2026-11-14T09:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Paige Owens",
+   "email": "paige.owens@example.com",
+   "phone": "(555) 890-4849",
+   "entity": "Owens Holdings LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "4913 Elm Dr, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "New construction"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 175000,
+  "rehab_budget": 510000,
+  "arv": 970000.0,
+  "amount": 668000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-14"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-19"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-25"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-12-09"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Paige Owens",
+   "email": "paige.owens@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 890-4849",
+   "loan_type": "ground_up",
+   "property_address": "4913 Elm Dr, Indianapolis, IN",
+   "amount": 668000.0,
+   "purchase_price": 175000,
+   "arv": 970000.0,
+   "term_sheet_sent_date": "2026-11-19",
+   "rehab_budget": 510000,
+   "entity_name": "Owens Holdings LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-12-09"
+  }
+ },
+ {
+  "id": "D-1038",
+  "created": "2026-11-09T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Hector Vega",
+   "email": "hector.vega@example.com",
+   "phone": "(555) 304-1073",
+   "entity": "Vega Homes LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "7444 Lakeview Blvd, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 505000,
+  "rehab_budget": 95000,
+  "arv": 960000.0,
+  "amount": 550000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-09"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-10"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-11-12"
+   }
+  ],
+  "lost_reason": "deal fell through",
+  "crm": {
+   "borrower_name": "Hector Vega",
+   "email": "hector.vega@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 304-1073",
+   "loan_type": "fix_flip",
+   "property_address": "7444 Lakeview Blvd, Columbus, OH",
+   "amount": 550000.0,
+   "purchase_price": 505000,
+   "arv": 960000.0
+  }
+ },
+ {
+  "id": "D-1039",
+  "created": "2026-10-14T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Zack Walsh",
+   "email": "zack.walsh@example.com",
+   "phone": "(555) 834-6729",
+   "entity": "Walsh Properties LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "6140 Lakeview Blvd, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 155000,
+  "rehab_budget": 125000,
+  "arv": 410000.0,
+  "amount": 264000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-14"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-14"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-17"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-26"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-05"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-08"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-14"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-25"
+   }
+  ],
+  "closedate": "2026-11-18",
+  "funded_amount": 264000.0,
+  "crm": {
+   "borrower_name": "Zack Walsh",
+   "email": "zack.walsh@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 834-6729",
+   "loan_type": "fix_flip",
+   "property_address": "6140 Lakeview Blvd, Phoenix, AZ",
+   "amount": 264000.0,
+   "purchase_price": 155000,
+   "arv": 410000.0,
+   "term_sheet_sent_date": "2026-10-18",
+   "rehab_budget": 125000,
+   "entity_name": "Walsh Properties LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-05",
+   "lender_approval_date": "2026-11-08",
+   "closedate": "2026-11-18",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-25",
+   "funded_amount": 264000.0
+  }
+ },
+ {
+  "id": "D-1040",
+  "created": "2026-10-21T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Elijah Vega",
+   "email": "elijah.vega@example.com",
+   "phone": "(555) 477-7713",
+   "entity": "Vega Capital LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "6945 Maple Ave, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 505000,
+  "rehab_budget": 50000,
+  "arv": 770000.0,
+  "amount": 504000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-21"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-22"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-13"
+  },
+  "crm": {
+   "borrower_name": "Elijah Vega",
+   "email": "elijah.vega@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 477-7713",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1041",
+  "created": "2026-09-19T11:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Yvonne Mensah",
+   "email": "yvonne.mensah@example.com",
+   "phone": "(555) 633-2860",
+   "entity": "Mensah Holdings LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "9566 Lakeview Blvd, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "New construction"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 90000,
+  "rehab_budget": 520000,
+  "arv": 950000.0,
+  "amount": 601000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-23"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-01"
+   }
+  ],
+  "lost_reason": "pricing",
+  "crm": {
+   "borrower_name": "Yvonne Mensah",
+   "email": "yvonne.mensah@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 633-2860",
+   "loan_type": "ground_up",
+   "property_address": "9566 Lakeview Blvd, Indianapolis, IN",
+   "amount": 601000.0,
+   "purchase_price": 90000,
+   "arv": 950000.0,
+   "term_sheet_sent_date": "2026-09-23",
+   "rehab_budget": 520000
+  }
+ },
+ {
+  "id": "D-1042",
+  "created": "2026-11-04T10:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Fiona Chen",
+   "email": "fiona.chen@example.com",
+   "phone": "(555) 244-8909",
+   "entity": "Chen Capital LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "6455 Oak St, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "New construction"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 400000,
+  "rehab_budget": 370000,
+  "arv": 1040000.0,
+  "amount": 728000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-04"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-04"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-06"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-07"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-17"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-27"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-12-02"
+   }
+  ],
+  "closedate": "2026-12-03",
+  "funded_amount": 728000.0,
+  "crm": {
+   "borrower_name": "Fiona Chen",
+   "email": "fiona.chen@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 244-8909",
+   "loan_type": "ground_up",
+   "property_address": "6455 Oak St, Columbus, OH",
+   "amount": 728000.0,
+   "purchase_price": 400000,
+   "arv": 1040000.0,
+   "term_sheet_sent_date": "2026-11-07",
+   "rehab_budget": 370000,
+   "entity_name": "Chen Capital LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-11-17",
+   "lender_approval_date": "2026-11-23",
+   "closedate": "2026-12-03",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-12-02",
+   "funded_amount": 728000.0
+  }
+ },
+ {
+  "id": "D-1043",
+  "created": "2026-09-15T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Keisha Diaz",
+   "email": "keisha.diaz@example.com",
+   "phone": "(555) 513-7882",
+   "entity": "Diaz Capital LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "7075 Hillcrest Ct, Birmingham, AL",
+   "city": "Birmingham",
+   "state": "AL",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 380000,
+  "rehab_budget": 110000,
+  "arv": 760000.0,
+  "amount": 452000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-15"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-16"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-20"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-09-30"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-12"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-10-21"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-03"
+   }
+  ],
+  "closedate": "2026-10-31",
+  "funded_amount": 452000.0,
+  "crm": {
+   "borrower_name": "Keisha Diaz",
+   "email": "keisha.diaz@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 513-7882",
+   "loan_type": "fix_flip",
+   "property_address": "7075 Hillcrest Ct, Birmingham, AL",
+   "amount": 452000.0,
+   "purchase_price": 380000,
+   "arv": 760000.0,
+   "term_sheet_sent_date": "2026-09-20",
+   "rehab_budget": 110000,
+   "entity_name": "Diaz Capital LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-10-12",
+   "lender_approval_date": "2026-10-21",
+   "closedate": "2026-10-31",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-03",
+   "funded_amount": 452000.0
+  }
+ },
+ {
+  "id": "D-1044",
+  "created": "2026-10-25T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Quinn Ramirez",
+   "email": "quinn.ramirez@example.com",
+   "phone": "(555) 951-6140",
+   "entity": "Ramirez Holdings LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "8356 Hillcrest Ct, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 115000,
+  "rehab_budget": 125000,
+  "arv": 310000.0,
+  "amount": 217000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-25"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-25"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-09"
+  },
+  "crm": {
+   "borrower_name": "Quinn Ramirez",
+   "email": "quinn.ramirez@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 951-6140",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1045",
+  "created": "2026-11-16T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Jamal Foster",
+   "email": "jamal.foster@example.com",
+   "phone": "(555) 825-5132",
+   "entity": "Foster Properties LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "4605 Park Pl, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 230000,
+  "rehab_budget": 35000,
+  "arv": 410000.0,
+  "amount": 242000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "approved",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-16"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-17"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-21"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-29"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-12-04"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-12-08"
+   }
+  ],
+  "next_step": {
+   "title": "send closing details",
+   "due": "2026-12-13"
+  },
+  "crm": {
+   "borrower_name": "Jamal Foster",
+   "email": "jamal.foster@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 825-5132",
+   "loan_type": "fix_flip",
+   "property_address": "4605 Park Pl, Nashville, TN",
+   "amount": 242000.0,
+   "purchase_price": 230000,
+   "arv": 410000.0,
+   "term_sheet_sent_date": "2026-11-23",
+   "rehab_budget": 35000,
+   "entity_name": "Foster Properties LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-12-04",
+   "lender_approval_date": "2026-12-08"
+  }
+ },
+ {
+  "id": "D-1046",
+  "created": "2026-10-23T10:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Dana Ramirez",
+   "email": "dana.ramirez@example.com",
+   "phone": "(555) 793-2713",
+   "entity": "Ramirez Capital LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "6186 Elm Dr, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "New construction"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 320000,
+  "rehab_budget": 530000,
+  "arv": 1230000.0,
+  "amount": 818000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-23"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-24"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-01"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-06"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-23"
+   }
+  ],
+  "closedate": "2026-11-26",
+  "funded_amount": 818000.0,
+  "crm": {
+   "borrower_name": "Dana Ramirez",
+   "email": "dana.ramirez@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 793-2713",
+   "loan_type": "ground_up",
+   "property_address": "6186 Elm Dr, Phoenix, AZ",
+   "amount": 818000.0,
+   "purchase_price": 320000,
+   "arv": 1230000.0,
+   "term_sheet_sent_date": "2026-10-27",
+   "rehab_budget": 530000,
+   "entity_name": "Ramirez Capital LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-06",
+   "lender_approval_date": "2026-11-11",
+   "closedate": "2026-11-26",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-23",
+   "funded_amount": 818000.0
+  }
+ },
+ {
+  "id": "D-1047",
+  "created": "2026-11-12T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Tia Vega",
+   "email": "tia.vega@example.com",
+   "phone": "(555) 335-9001",
+   "entity": "Vega Properties LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "465 Maple Ave, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 415000,
+  "rehab_budget": 80000,
+  "arv": 770000.0,
+  "amount": 454000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-13"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-16"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-19"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-24"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-12-08"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-08"
+  },
+  "crm": {
+   "borrower_name": "Tia Vega",
+   "email": "tia.vega@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 335-9001",
+   "loan_type": "fix_flip",
+   "property_address": "465 Maple Ave, Phoenix, AZ",
+   "amount": 454000.0,
+   "purchase_price": 415000,
+   "arv": 770000.0,
+   "term_sheet_sent_date": "2026-11-19",
+   "rehab_budget": 80000,
+   "entity_name": "Vega Properties LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-12-08"
+  }
+ },
+ {
+  "id": "D-1048",
+  "created": "2026-11-09T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Dana Chen",
+   "email": "dana.chen@example.com",
+   "phone": "(555) 470-1188",
+   "entity": "Chen Holdings LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "9843 Park Pl, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 515000,
+  "rehab_budget": 150000,
+  "arv": 890000.0,
+  "amount": 614000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "closing",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-09"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-10"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-17"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-23"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-27"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-12-04"
+   }
+  ],
+  "closedate": "2026-12-15",
+  "next_step": {
+   "title": "confirm closing",
+   "due": "2026-12-17"
+  },
+  "crm": {
+   "borrower_name": "Dana Chen",
+   "email": "dana.chen@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 470-1188",
+   "loan_type": "fix_flip",
+   "property_address": "9843 Park Pl, Nashville, TN",
+   "amount": 614000.0,
+   "purchase_price": 515000,
+   "arv": 890000.0,
+   "term_sheet_sent_date": "2026-11-11",
+   "rehab_budget": 150000,
+   "entity_name": "Chen Holdings LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-11-23",
+   "lender_approval_date": "2026-11-27",
+   "closedate": "2026-12-15",
+   "title_company": "Peachtree Title Co."
+  }
+ },
+ {
+  "id": "D-1049",
+  "created": "2026-11-18T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Carlos Jensen",
+   "email": "carlos.jensen@example.com",
+   "phone": "(555) 584-8154",
+   "entity": "Jensen Homes LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "7513 Pine Ridge Rd, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 395000,
+  "rehab_budget": 135000,
+  "arv": 760000.0,
+  "amount": 490000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-19"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-21"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-28"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-12-09"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-11"
+  },
+  "crm": {
+   "borrower_name": "Carlos Jensen",
+   "email": "carlos.jensen@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 584-8154",
+   "loan_type": "fix_flip",
+   "property_address": "7513 Pine Ridge Rd, Phoenix, AZ",
+   "amount": 490000.0,
+   "purchase_price": 395000,
+   "arv": 760000.0,
+   "term_sheet_sent_date": "2026-11-21",
+   "rehab_budget": 135000,
+   "entity_name": "Jensen Homes LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-12-09"
+  }
+ },
+ {
+  "id": "D-1050",
+  "created": "2026-11-30T16:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Fiona Ibarra",
+   "email": "fiona.ibarra@example.com",
+   "phone": "(555) 534-4144",
+   "entity": "Ibarra Homes LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "9950 Cedar Ln, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 215000,
+  "rehab_budget": 50000,
+  "arv": 400000.0,
+  "amount": 244000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-01"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Fiona Ibarra",
+   "email": "fiona.ibarra@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 534-4144",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1051",
+  "created": "2026-11-11T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Mensah",
+   "email": "grant.mensah@example.com",
+   "phone": "(555) 348-1539",
+   "entity": "Mensah Holdings LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "1847 Pine Ridge Rd, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 135000,
+  "rehab_budget": 115000,
+  "arv": 390000.0,
+  "amount": 236000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "lender_review",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-29"
+   }
+  ],
+  "next_step": {
+   "title": "lender check-in",
+   "due": "2026-12-16"
+  },
+  "crm": {
+   "borrower_name": "Grant Mensah",
+   "email": "grant.mensah@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 348-1539",
+   "loan_type": "fix_flip",
+   "property_address": "1847 Pine Ridge Rd, Phoenix, AZ",
+   "amount": 236000.0,
+   "purchase_price": 135000,
+   "arv": 390000.0,
+   "term_sheet_sent_date": "2026-11-12",
+   "rehab_budget": 115000,
+   "entity_name": "Mensah Holdings LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-11-29"
+  }
+ },
+ {
+  "id": "D-1052",
+  "created": "2026-09-16T09:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Dana Hughes",
+   "email": "dana.hughes@example.com",
+   "phone": "(555) 971-2433",
+   "entity": "Hughes Capital LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "1736 Pine Ridge Rd, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "New construction"
+  },
+  "lead_source": "website form",
+  "purchase_price": 160000,
+  "rehab_budget": 270000,
+  "arv": 540000.0,
+  "amount": 378000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-16"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-16"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-09-26"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-17"
+  },
+  "crm": {
+   "borrower_name": "Dana Hughes",
+   "email": "dana.hughes@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 971-2433",
+   "loan_type": "ground_up",
+   "property_address": "1736 Pine Ridge Rd, Indianapolis, IN",
+   "amount": 378000.0,
+   "purchase_price": 160000,
+   "arv": 540000.0,
+   "term_sheet_sent_date": "2026-09-19",
+   "rehab_budget": 270000,
+   "entity_name": "Hughes Capital LLC"
+  }
+ },
+ {
+  "id": "D-1053",
+  "created": "2026-10-07T15:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Tia Adams",
+   "email": "tia.adams@example.com",
+   "phone": "(555) 300-6681",
+   "entity": "Adams Homes LLC",
+   "experience": 0
+  },
+  "property": {
+   "address": "8912 Cedar Ln, Phoenix, AZ",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 105000,
+  "rehab_budget": 90000,
+  "arv": 280000.0,
+  "amount": 184000.0,
+  "lender_name": null,
+  "stage": "term_sheet_sent",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-07"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-07"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-10"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-10"
+   }
+  ],
+  "next_step": {
+   "title": "term sheet follow-up",
+   "due": "2026-12-08"
+  },
+  "crm": {
+   "borrower_name": "Tia Adams",
+   "email": "tia.adams@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 300-6681",
+   "loan_type": "fix_flip",
+   "property_address": "8912 Cedar Ln, Phoenix, AZ",
+   "amount": 184000.0,
+   "purchase_price": 105000,
+   "arv": 280000.0,
+   "term_sheet_sent_date": "2026-10-10",
+   "rehab_budget": 90000
+  }
+ },
+ {
+  "id": "D-1054",
+  "created": "2026-10-27T15:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Paige Foster",
+   "email": "paige.foster@example.com",
+   "phone": "(555) 727-5269",
+   "entity": "Foster Properties LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "3617 Cedar Ln, Charlotte, NC",
+   "city": "Charlotte",
+   "state": "NC",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 465000,
+  "rehab_budget": 80000,
+  "arv": 860000.0,
+  "amount": 498000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-27"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-05"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Paige Foster",
+   "email": "paige.foster@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 727-5269",
+   "loan_type": "fix_flip",
+   "property_address": "3617 Cedar Ln, Charlotte, NC",
+   "amount": 498000.0,
+   "purchase_price": 465000,
+   "arv": 860000.0,
+   "term_sheet_sent_date": "2026-10-28",
+   "rehab_budget": 80000,
+   "entity_name": "Foster Properties LLC"
+  }
+ },
+ {
+  "id": "D-1055",
+  "created": "2026-09-19T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Jensen",
+   "email": "grant.jensen@example.com",
+   "phone": "(555) 845-4826",
+   "entity": "Jensen Homes LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "8808 Maple Ave, Cleveland, OH",
+   "city": "Cleveland",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 435000,
+  "rehab_budget": 105000,
+  "arv": 710000.0,
+  "amount": 496000.0,
+  "lender_name": "Harbor Point Capital",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-19"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-20"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-24"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-06"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-15"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-06"
+   }
+  ],
+  "closedate": "2026-11-03",
+  "funded_amount": 496000.0,
+  "crm": {
+   "borrower_name": "Grant Jensen",
+   "email": "grant.jensen@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 845-4826",
+   "loan_type": "fix_flip",
+   "property_address": "8808 Maple Ave, Cleveland, OH",
+   "amount": 496000.0,
+   "purchase_price": 435000,
+   "arv": 710000.0,
+   "term_sheet_sent_date": "2026-09-26",
+   "rehab_budget": 105000,
+   "entity_name": "Jensen Homes LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": "2026-10-15",
+   "lender_approval_date": "2026-10-20",
+   "closedate": "2026-11-03",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-06",
+   "funded_amount": 496000.0
+  }
+ },
+ {
+  "id": "D-1056",
+  "created": "2026-09-11T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Yvonne Evans",
+   "email": "yvonne.evans@example.com",
+   "phone": "(555) 364-4870",
+   "entity": "Evans Capital LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "4338 Oak St, Tampa, FL",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 295000,
+  "rehab_budget": 120000,
+  "arv": 590000.0,
+  "amount": 386000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-11"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-11"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Yvonne Evans",
+   "email": "yvonne.evans@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 364-4870",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1057",
+  "created": "2026-10-16T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Dana Vega",
+   "email": "dana.vega@example.com",
+   "phone": "(555) 675-1555",
+   "entity": "Vega Holdings LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "7252 Cedar Ln, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 265000,
+  "rehab_budget": 55000,
+  "arv": 500000.0,
+  "amount": 294000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-16"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-17"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-19"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-22"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-28"
+   }
+  ],
+  "lost_reason": "didn't meet guidelines",
+  "crm": {
+   "borrower_name": "Dana Vega",
+   "email": "dana.vega@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 675-1555",
+   "loan_type": "fix_flip",
+   "property_address": "7252 Cedar Ln, Dallas, TX",
+   "amount": 294000.0,
+   "purchase_price": 265000,
+   "arv": 500000.0,
+   "term_sheet_sent_date": "2026-10-22",
+   "rehab_budget": 55000
+  }
+ },
+ {
+  "id": "D-1058",
+  "created": "2026-09-26T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Hector Walsh",
+   "email": "hector.walsh@example.com",
+   "phone": "(555) 434-3973",
+   "entity": "Walsh Holdings LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "7186 Lakeview Blvd, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 500000,
+  "rehab_budget": 135000,
+  "arv": 920000.0,
+  "amount": 585000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-28"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-29"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-08"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-13"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-10-24"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-10-29"
+   }
+  ],
+  "closedate": "2026-11-01",
+  "funded_amount": 585000.0,
+  "crm": {
+   "borrower_name": "Hector Walsh",
+   "email": "hector.walsh@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 434-3973",
+   "loan_type": "fix_flip",
+   "property_address": "7186 Lakeview Blvd, Indianapolis, IN",
+   "amount": 585000.0,
+   "purchase_price": 500000,
+   "arv": 920000.0,
+   "term_sheet_sent_date": "2026-09-29",
+   "rehab_budget": 135000,
+   "entity_name": "Walsh Holdings LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-10-13",
+   "lender_approval_date": "2026-10-20",
+   "closedate": "2026-11-01",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-10-29",
+   "funded_amount": 585000.0
+  }
+ },
+ {
+  "id": "D-1059",
+  "created": "2026-10-09T09:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Imani Stone",
+   "email": "imani.stone@example.com",
+   "phone": "(555) 788-8483",
+   "entity": "Stone Properties LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "8491 Maple Ave, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "New construction"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 215000,
+  "rehab_budget": 580000,
+  "arv": 1090000.0,
+  "amount": 763000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-09"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-10"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-14"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-17"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-22"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-05"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-10"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-15"
+   }
+  ],
+  "closedate": "2026-11-13",
+  "funded_amount": 763000.0,
+  "crm": {
+   "borrower_name": "Imani Stone",
+   "email": "imani.stone@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 788-8483",
+   "loan_type": "ground_up",
+   "property_address": "8491 Maple Ave, Atlanta, GA",
+   "amount": 763000.0,
+   "purchase_price": 215000,
+   "arv": 1090000.0,
+   "term_sheet_sent_date": "2026-10-17",
+   "rehab_budget": 580000,
+   "entity_name": "Stone Properties LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-10-28",
+   "lender_approval_date": "2026-11-05",
+   "closedate": "2026-11-13",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-15",
+   "funded_amount": 763000.0
+  }
+ },
+ {
+  "id": "D-1060",
+  "created": "2026-10-18T18:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Lamar Tran",
+   "email": "lamar.tran@example.com",
+   "phone": "(555) 739-4586",
+   "entity": "Tran Homes LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "3573 Pine Ridge Rd, Birmingham, AL",
+   "city": "Birmingham",
+   "state": "AL",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 230000,
+  "rehab_budget": 70000,
+  "arv": 450000.0,
+  "amount": 277000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "funded",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-18"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-21"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-26"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-06"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-11-19"
+   },
+   {
+    "stage": "funded",
+    "date": "2026-11-29"
+   }
+  ],
+  "closedate": "2026-11-29",
+  "funded_amount": 277000.0,
+  "crm": {
+   "borrower_name": "Lamar Tran",
+   "email": "lamar.tran@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 739-4586",
+   "loan_type": "fix_flip",
+   "property_address": "3573 Pine Ridge Rd, Birmingham, AL",
+   "amount": 277000.0,
+   "purchase_price": 230000,
+   "arv": 450000.0,
+   "term_sheet_sent_date": "2026-10-21",
+   "rehab_budget": 70000,
+   "entity_name": "Tran Homes LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-06",
+   "lender_approval_date": "2026-11-15",
+   "closedate": "2026-11-29",
+   "title_company": "Peachtree Title Co.",
+   "funded_date": "2026-11-29",
+   "funded_amount": 277000.0
+  }
+ },
+ {
+  "id": "D-1061",
+  "created": "2026-11-11T12:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Wendy Ibarra",
+   "email": "wendy.ibarra@example.com",
+   "phone": "(555) 939-5607",
+   "entity": "Ibarra Capital LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "5045 Lakeview Blvd, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 205000,
+  "rehab_budget": 100000,
+  "arv": 380000.0,
+  "amount": 266000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-13"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-11-22"
+   }
+  ],
+  "lost_reason": "didn't meet guidelines",
+  "crm": {
+   "borrower_name": "Wendy Ibarra",
+   "email": "wendy.ibarra@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 939-5607",
+   "loan_type": "fix_flip",
+   "property_address": "5045 Lakeview Blvd, Indianapolis, IN",
+   "amount": 266000.0,
+   "purchase_price": 205000,
+   "arv": 380000.0,
+   "term_sheet_sent_date": "2026-11-15",
+   "rehab_budget": 100000
+  }
+ },
+ {
+  "id": "D-1062",
+  "created": "2026-10-30T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Lamar Vega",
+   "email": "lamar.vega@example.com",
+   "phone": "(555) 273-5800",
+   "entity": "Vega Capital LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "9577 Pine Ridge Rd, Columbus, OH",
+   "city": "Columbus",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 510000,
+  "rehab_budget": 25000,
+  "arv": 710000.0,
+  "amount": 484000.0,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-30"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-30"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-02"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Lamar Vega",
+   "email": "lamar.vega@example.com",
+   "lead_source": "broker referral",
+   "phone": "(555) 273-5800",
+   "loan_type": "fix_flip",
+   "property_address": "9577 Pine Ridge Rd, Columbus, OH",
+   "amount": 484000.0,
+   "purchase_price": 510000,
+   "arv": 710000.0
+  }
+ },
+ {
+  "id": "D-1063",
+  "created": "2026-09-23T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Wendy Stone",
+   "email": "wendy.stone@example.com",
+   "phone": "(555) 418-9696",
+   "entity": "Stone Holdings LLC",
+   "experience": 12
+  },
+  "property": {
+   "address": "2016 Ridgeway Dr, Charlotte, NC",
+   "city": "Charlotte",
+   "state": "NC",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 280000,
+  "rehab_budget": 55000,
+  "arv": 480000.0,
+  "amount": 307000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-23"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-24"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-09-26"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-01"
+   }
+  ],
+  "lost_reason": "deal fell through",
+  "crm": {
+   "borrower_name": "Wendy Stone",
+   "email": "wendy.stone@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 418-9696",
+   "loan_type": "fix_flip",
+   "property_address": "2016 Ridgeway Dr, Charlotte, NC",
+   "amount": 307000.0,
+   "purchase_price": 280000,
+   "arv": 480000.0,
+   "term_sheet_sent_date": "2026-09-26",
+   "rehab_budget": 55000
+  }
+ },
+ {
+  "id": "D-1064",
+  "created": "2026-10-02T17:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Fiona Kowalski",
+   "email": "fiona.kowalski@example.com",
+   "phone": "(555) 676-7143",
+   "entity": "Kowalski Homes LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "1335 Pine Ridge Rd, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 450000,
+  "rehab_budget": 100000,
+  "arv": 820000.0,
+  "amount": 505000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-02"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-03"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-04"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-04"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-10-12"
+   }
+  ],
+  "lost_reason": "unresponsive",
+  "crm": {
+   "borrower_name": "Fiona Kowalski",
+   "email": "fiona.kowalski@example.com",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 676-7143",
+   "loan_type": "fix_flip",
+   "property_address": "1335 Pine Ridge Rd, Atlanta, GA",
+   "amount": 505000.0,
+   "purchase_price": 450000,
+   "arv": 820000.0,
+   "term_sheet_sent_date": "2026-10-04",
+   "rehab_budget": 100000
+  }
+ },
+ {
+  "id": "D-1065",
+  "created": "2026-10-09T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Grant Novak",
+   "email": "grant.novak@example.com",
+   "phone": "(555) 574-6592",
+   "entity": "Novak Homes LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "4755 Hillcrest Ct, Atlanta, GA",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 305000,
+  "rehab_budget": 40000,
+  "arv": 540000.0,
+  "amount": 314000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-09"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-10"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-11"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-13"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-23"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-13"
+  },
+  "crm": {
+   "borrower_name": "Grant Novak",
+   "email": "grant.novak@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 574-6592",
+   "loan_type": "fix_flip",
+   "property_address": "4755 Hillcrest Ct, Atlanta, GA",
+   "amount": 314000.0,
+   "purchase_price": 305000,
+   "arv": 540000.0,
+   "term_sheet_sent_date": "2026-10-13",
+   "rehab_budget": 40000,
+   "entity_name": "Novak Homes LLC"
+  }
+ },
+ {
+  "id": "D-1066",
+  "created": "2026-11-14T18:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Dana Kowalski",
+   "email": "dana.kowalski@example.com",
+   "phone": "(555) 850-2434",
+   "entity": "Kowalski Holdings LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "9181 Hillcrest Ct, Nashville, TN",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "New construction"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 280000,
+  "rehab_budget": 330000,
+  "arv": 890000.0,
+  "amount": 582000.0,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "approved",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-14"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-14"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-15"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-16"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-12-01"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-12-08"
+   }
+  ],
+  "next_step": {
+   "title": "send closing details",
+   "due": "2026-12-17"
+  },
+  "crm": {
+   "borrower_name": "Dana Kowalski",
+   "email": "dana.kowalski@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 850-2434",
+   "loan_type": "ground_up",
+   "property_address": "9181 Hillcrest Ct, Nashville, TN",
+   "amount": 582000.0,
+   "purchase_price": 280000,
+   "arv": 890000.0,
+   "term_sheet_sent_date": "2026-11-16",
+   "rehab_budget": 330000,
+   "entity_name": "Kowalski Holdings LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-12-01",
+   "lender_approval_date": "2026-12-08"
+  }
+ },
+ {
+  "id": "D-1067",
+  "created": "2026-09-14T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Brianna Walsh",
+   "email": "brianna.walsh@example.com",
+   "phone": "(555) 879-3970",
+   "entity": "Walsh Holdings LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "1748 Maple Ave, Dallas, TX",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 490000,
+  "rehab_budget": 145000,
+  "arv": 830000.0,
+  "amount": 581000.0,
+  "lender_name": null,
+  "stage": "lost",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-09-14"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-09-14"
+   },
+   {
+    "stage": "lost",
+    "date": "2026-09-17"
+   }
+  ],
+  "lost_reason": "went with another lender",
+  "crm": {
+   "borrower_name": "Brianna Walsh",
+   "email": "brianna.walsh@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 879-3970",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1068",
+  "created": "2026-10-31T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Sean Vega",
+   "email": "sean.vega@example.com",
+   "phone": "(555) 240-2947",
+   "entity": "Vega Homes LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "7414 Oak St, Indianapolis, IN",
+   "city": "Indianapolis",
+   "state": "IN",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": 120000,
+  "rehab_budget": 100000,
+  "arv": 320000.0,
+  "amount": 208000.0,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-31"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-01"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-03"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-06"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-10"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-14"
+  },
+  "crm": {
+   "borrower_name": "Sean Vega",
+   "email": "sean.vega@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 240-2947",
+   "loan_type": "fix_flip",
+   "property_address": "7414 Oak St, Indianapolis, IN",
+   "amount": 208000.0,
+   "purchase_price": 120000,
+   "arv": 320000.0,
+   "term_sheet_sent_date": "2026-11-06",
+   "rehab_budget": 100000,
+   "entity_name": "Vega Homes LLC"
+  }
+ },
+ {
+  "id": "D-1069",
+  "created": "2026-12-10T08:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Wendy Diaz",
+   "email": "wendy.diaz@example.com",
+   "phone": "(555) 332-8738",
+   "entity": "Diaz Holdings LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "9422 Cedar Ln, Birmingham, AL",
+   "city": "Birmingham",
+   "state": "AL",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 145000,
+  "rehab_budget": 55000,
+  "arv": 310000.0,
+  "amount": 186000.0,
+  "lender_name": null,
+  "stage": "contacted",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-10"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-10"
+   }
+  ],
+  "next_step": {
+   "title": "intro call",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Wendy Diaz",
+   "email": "wendy.diaz@example.com",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 332-8738",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1101",
+  "created": "2026-12-09T16:40",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Marcus Bell",
+   "email": "marcus.bell@example.com",
+   "phone": "(555) 926-9160",
+   "entity": "Bell Street Homes LLC",
+   "experience": 2
+  },
+  "property": {
+   "address": "77 Glenwood Ave SE, Atlanta, GA 30316",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "website form",
+  "purchase_price": null,
+  "rehab_budget": null,
+  "arv": null,
+  "amount": null,
+  "lender_name": null,
+  "stage": "new_lead",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-09"
+   }
+  ],
+  "lead_message": "Hi, I'm under contract on a 3/1 in Ormewood Park for $240k, need about $60k for rehab. Closing in 3 weeks. Do you lend in Atlanta? Is 90% of purchase possible?",
+  "next_step": {
+   "title": "first response",
+   "due": "2026-12-09"
+  },
+  "crm": {
+   "borrower_name": "Marcus Bell",
+   "email": "marcus.bell@example.com",
+   "lead_source": "website form",
+   "phone": "(555) 926-9160",
+   "loan_type": "fix_flip"
+  }
+ },
+ {
+  "id": "D-1102",
+  "created": "2026-12-04T11:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Tasha Morgan",
+   "email": "tasha@morganpg.example",
+   "phone": "(555) 903-2305",
+   "entity": "Morgan Property Group LLC",
+   "experience": 6
+  },
+  "property": {
+   "address": "412 Oakridge Drive, Atlanta, GA 30310",
+   "city": "Atlanta",
+   "state": "GA",
+   "type": "SFR"
+  },
+  "lead_source": "repeat borrower",
+  "purchase_price": 285000,
+  "rehab_budget": 95000,
+  "arv": 510000,
+  "amount": 342000,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-04"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-05"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-10"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-11"
+  },
+  "crm": {
+   "borrower_name": "Tasha Morgan",
+   "email": "tasha@morganpg.example",
+   "lead_source": "repeat borrower",
+   "phone": "(555) 903-2305",
+   "loan_type": "fix_flip",
+   "property_address": "412 Oakridge Drive, Atlanta, GA 30310",
+   "amount": 342000,
+   "purchase_price": 285000,
+   "arv": 510000
+  }
+ },
+ {
+  "id": "D-1103",
+  "created": "2026-12-07T09:15",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Ravi Desai",
+   "email": "ravi@desaidev.example",
+   "phone": "(555) 788-8188",
+   "entity": "Desai Development LLC",
+   "experience": 3
+  },
+  "property": {
+   "address": "2218 West Coronado Road, Phoenix, AZ 85009",
+   "city": "Phoenix",
+   "state": "AZ",
+   "type": "New construction"
+  },
+  "lead_source": "broker referral",
+  "purchase_price": 140000,
+  "rehab_budget": 460000,
+  "arv": 890000,
+  "amount": 520000,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-07"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-08"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-10"
+   }
+  ],
+  "next_step": {
+   "title": "send term sheet",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Ravi Desai",
+   "email": "ravi@desaidev.example",
+   "lead_source": "broker referral",
+   "phone": "(555) 788-8188",
+   "loan_type": "ground_up",
+   "property_address": "2218 West Coronado Road, Phoenix, AZ 85009",
+   "amount": 520000,
+   "purchase_price": 140000,
+   "arv": 890000
+  }
+ },
+ {
+  "id": "D-1104",
+  "created": "2026-12-08T14:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Kevin O'Brien",
+   "email": "kobrien@example.com",
+   "phone": "(555) 627-8814",
+   "entity": "(not formed)",
+   "experience": 0
+  },
+  "property": {
+   "address": "1457 West 98th Street, Cleveland, OH 44102",
+   "city": "Cleveland",
+   "state": "OH",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": null,
+  "rehab_budget": null,
+  "arv": null,
+  "amount": null,
+  "lender_name": null,
+  "stage": "call_done",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-12-08"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-12-09"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-12-10"
+   }
+  ],
+  "next_step": {
+   "title": "send ARV guidance",
+   "due": "2026-12-11"
+  },
+  "crm": {
+   "borrower_name": "Kevin O'Brien",
+   "email": "kobrien@example.com",
+   "lead_source": "Google ads",
+   "phone": "(555) 627-8814",
+   "loan_type": "fix_flip",
+   "property_address": "1457 West 98th Street, Cleveland, OH 44102",
+   "amount": null,
+   "purchase_price": null,
+   "arv": null
+  }
+ },
+ {
+  "id": "D-1090",
+  "created": "2026-11-18T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Angela Brooks",
+   "email": "angela@brookshomes.example",
+   "phone": "(555) 866-6440",
+   "entity": "Brooks Homes LLC",
+   "experience": 4
+  },
+  "property": {
+   "address": "903 Delmar Ave, Charlotte, NC 28208",
+   "city": "Charlotte",
+   "state": "NC",
+   "type": "SFR"
+  },
+  "lead_source": "Google ads",
+  "purchase_price": 210000,
+  "rehab_budget": 70000,
+  "arv": 395000,
+  "amount": 259000,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-18"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-20"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-24"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-28"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-08"
+  },
+  "crm": {
+   "borrower_name": "Angela Brooks",
+   "email": "angela@brookshomes.example",
+   "lead_source": "Google ads",
+   "phone": "(555) 866-6440",
+   "loan_type": "fix_flip",
+   "property_address": "903 Delmar Ave, Charlotte, NC 28208",
+   "amount": 259000,
+   "purchase_price": 210000,
+   "arv": 395000,
+   "term_sheet_sent_date": "2026-11-24",
+   "rehab_budget": 70000
+  }
+ },
+ {
+  "id": "D-1092",
+  "created": "2026-11-10T10:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Derek Fields",
+   "email": "dfields@example.com",
+   "phone": "(555) 901-7163",
+   "entity": "Fields Capital LLC",
+   "experience": 1
+  },
+  "property": {
+   "address": "58 Wren St, Tampa, FL 33604",
+   "city": "Tampa",
+   "state": "FL",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 180000,
+  "rehab_budget": 55000,
+  "arv": 330000,
+  "amount": 217000,
+  "lender_name": null,
+  "stage": "docs_collecting",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-11-10"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-11-11"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-14"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-18"
+   }
+  ],
+  "next_step": {
+   "title": "doc follow-up",
+   "due": "2026-12-05"
+  },
+  "crm": {
+   "borrower_name": "Derek Fields",
+   "email": "dfields@example.com",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 901-7163",
+   "loan_type": "fix_flip",
+   "property_address": "58 Wren St, Tampa, FL 33604",
+   "amount": 217000,
+   "purchase_price": 180000,
+   "arv": 330000,
+   "term_sheet_sent_date": "2026-11-14",
+   "rehab_budget": 55000,
+   "entity_name": "Fields Capital LLC"
+  }
+ },
+ {
+  "id": "D-1085",
+  "created": "2026-10-28T09:00",
+  "loan_type": "fix_flip",
+  "borrower": {
+   "name": "Luis Herrera",
+   "email": "luis@herrerare.example",
+   "phone": "(555) 800-1692",
+   "entity": "Herrera RE Partners LLC",
+   "experience": 5
+  },
+  "property": {
+   "address": "2741 Seminole St, Dallas, TX 75215",
+   "city": "Dallas",
+   "state": "TX",
+   "type": "SFR"
+  },
+  "lead_source": "BiggerPockets",
+  "purchase_price": 255000,
+  "rehab_budget": 85000,
+  "arv": 425000,
+  "amount": 301000,
+  "lender_name": "Harbor Point Capital",
+  "stage": "approved",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-28"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-30"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-11-02"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-11-05"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-25"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-12-09"
+   }
+  ],
+  "next_step": {
+   "title": "send closing details",
+   "due": "2026-12-10"
+  },
+  "crm": {
+   "borrower_name": "Luis Herrera",
+   "email": "luis@herrerare.example",
+   "lead_source": "BiggerPockets",
+   "phone": "(555) 800-1692",
+   "loan_type": "fix_flip",
+   "property_address": "2741 Seminole St, Dallas, TX 75215",
+   "amount": 301000,
+   "purchase_price": 255000,
+   "arv": 425000,
+   "term_sheet_sent_date": "2026-11-02",
+   "rehab_budget": 85000,
+   "entity_name": "Herrera RE Partners LLC",
+   "lender_name": "Harbor Point Capital",
+   "submitted_date": null,
+   "lender_approval_date": "2026-12-09"
+  }
+ },
+ {
+  "id": "D-1080",
+  "created": "2026-10-15T09:00",
+  "loan_type": "ground_up",
+  "borrower": {
+   "name": "Sam Whitfield",
+   "email": "sam@whitfieldbuilds.example",
+   "phone": "(555) 711-6682",
+   "entity": "Whitfield Builds LLC",
+   "experience": 8
+  },
+  "property": {
+   "address": "16 Larkspur Ln, Nashville, TN 37207",
+   "city": "Nashville",
+   "state": "TN",
+   "type": "New construction"
+  },
+  "lead_source": "REIA meetup",
+  "purchase_price": 190000,
+  "rehab_budget": 540000,
+  "arv": 1150000,
+  "amount": 610000,
+  "lender_name": "Keystone Builder Finance",
+  "stage": "closing",
+  "stage_history": [
+   {
+    "stage": "new_lead",
+    "date": "2026-10-15"
+   },
+   {
+    "stage": "contacted",
+    "date": "2026-10-15"
+   },
+   {
+    "stage": "call_done",
+    "date": "2026-10-17"
+   },
+   {
+    "stage": "term_sheet_sent",
+    "date": "2026-10-20"
+   },
+   {
+    "stage": "docs_collecting",
+    "date": "2026-10-23"
+   },
+   {
+    "stage": "lender_review",
+    "date": "2026-11-12"
+   },
+   {
+    "stage": "approved",
+    "date": "2026-11-26"
+   },
+   {
+    "stage": "closing",
+    "date": "2026-12-03"
+   }
+  ],
+  "closedate": "2026-12-15",
+  "next_step": {
+   "title": "confirm closing",
+   "due": "2026-12-12"
+  },
+  "crm": {
+   "borrower_name": "Sam Whitfield",
+   "email": "sam@whitfieldbuilds.example",
+   "lead_source": "REIA meetup",
+   "phone": "(555) 711-6682",
+   "loan_type": "ground_up",
+   "property_address": "16 Larkspur Ln, Nashville, TN 37207",
+   "amount": 610000,
+   "purchase_price": 190000,
+   "arv": 1150000,
+   "term_sheet_sent_date": "2026-10-20",
+   "rehab_budget": 540000,
+   "entity_name": "Whitfield Builds LLC",
+   "lender_name": "Keystone Builder Finance",
+   "submitted_date": "2026-11-12",
+   "lender_approval_date": "2026-11-26",
+   "closedate": "2026-12-15",
+   "title_company": "Peachtree Title Co."
+  }
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "_comment": "Map each field to a cell in YOUR Excel term sheet. agent_may_fill=false means Claude never writes it (pricing, credit, money decisions). required lists the loan types that need it.",
+  "sheet": "Term Sheet",
+  "fields": [
+    {"key": "borrower_name",      "label": "Borrower / Guarantor",        "cell": "B6",  "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "entity_name",        "label": "Borrowing Entity",            "cell": "B7",  "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "property_address",   "label": "Property Address",            "cell": "B8",  "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "property_type",      "label": "Property Type",               "cell": "B9",  "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "loan_purpose",       "label": "Purpose (Purchase / Refi)",   "cell": "B10", "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "purchase_price",     "label": "Purchase / Land Price",       "cell": "B11", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "rehab_budget",       "label": "Rehab / Construction Budget", "cell": "B12", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "arv",                "label": "After-Repair Value (ARV)",    "cell": "B13", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "requested_amount",   "label": "Loan Amount Requested",       "cell": "B14", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "term_months",        "label": "Term (months)",               "cell": "B15", "type": "int",   "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "experience_count",   "label": "Completed Projects (24 mo)",  "cell": "B16", "type": "int",   "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "target_close_date",  "label": "Target Closing Date",         "cell": "B17", "type": "date",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "exit_strategy",      "label": "Exit Strategy",               "cell": "B18", "type": "text",  "required": ["fix_flip", "ground_up"], "agent_may_fill": true},
+    {"key": "permits_status",     "label": "Permits / Plans Status",      "cell": "B19", "type": "text",  "required": ["ground_up"],             "agent_may_fill": true},
+    {"key": "general_contractor", "label": "General Contractor",          "cell": "B20", "type": "text",  "required": ["ground_up"],             "agent_may_fill": true},
+    {"key": "stated_fico",        "label": "Stated FICO (credit)",        "cell": "B21", "type": "int",   "required": ["fix_flip", "ground_up"], "agent_may_fill": false, "reason": "credit"},
+    {"key": "interest_rate",      "label": "Interest Rate",               "cell": "B24", "type": "pct",   "required": ["fix_flip", "ground_up"], "agent_may_fill": false, "reason": "pricing"},
+    {"key": "origination_points", "label": "Origination Points",          "cell": "B25", "type": "num",   "required": ["fix_flip", "ground_up"], "agent_may_fill": false, "reason": "pricing"},
+    {"key": "initial_advance",    "label": "Initial Advance (Day-1 $)",   "cell": "B26", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": false, "reason": "money"},
+    {"key": "lender_fees",        "label": "Lender / Underwriting Fees",  "cell": "B27", "type": "money", "required": ["fix_flip", "ground_up"], "agent_may_fill": false, "reason": "money"}
+  ],
+  "computed": [
+    {"label": "Loan-to-Cost (LTC)",  "cell": "B30", "formula": "=IFERROR(B14/(B11+B12),\"\")", "format": "0.0%"},
+    {"label": "Loan-to-ARV",         "cell": "B31", "formula": "=IFERROR(B14/B13,\"\")",       "format": "0.0%"},
+    {"label": "Day-1 LTV (purchase)","cell": "B32", "formula": "=IFERROR(B26/B11,\"\")",       "format": "0.0%"}
+  ]
+}

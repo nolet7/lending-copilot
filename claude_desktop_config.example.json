@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lending-copilot": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "cwd": "/Users/jordan/lending-copilot",
+      "env": { "COPILOT_STATE": "/Users/jordan/lending-copilot/state" }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "owner_name": "Jordan Reyes",
+  "company": "Summit Bridge Capital",
+  "owner_email": "jordan@summitbridge.example",
+  "booking_link": "https://meetings.hubspot.com/jordan-reyes/intro-call",
+  "timezone": "America/New_York",
+  "approval_code_ttl_hours": 48,
+  "approved_draft_ttl_hours": 72,
+  "borrower_email_mode": "gmail_draft",
+  "sms_and_calls_enabled": false,
+  "adapter_mode": "dry_run",
+  "reminder_cadence_days": [2, 5, 9],
+  "max_reminders_before_call": 3,
+  "lead_response_sla_hours": 2
+}

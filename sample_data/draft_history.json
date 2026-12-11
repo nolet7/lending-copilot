@@ -1,0 +1,986 @@
+[
+ {
+  "kind": "reminder",
+  "month": "2026-09",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Wrong borrower name"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-09",
+  "similarity": 0.736,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.867,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.764,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.643,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 0.904,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-09",
+  "similarity": 0.752,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 0.695,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-09",
+  "similarity": 0.862,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-09",
+  "similarity": 0.568,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Too long"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-09",
+  "similarity": 0.865,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.588,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-09",
+  "similarity": 0.635,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-09",
+  "similarity": 0.72,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-09",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Don't mention rates in first email"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-09",
+  "similarity": 0.701,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-09",
+  "similarity": 0.745,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.895,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-09",
+  "similarity": 0.833,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.933,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 0.623,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 0.936,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Don't mention rates in first email"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Too long"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.653,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 0.572,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Ask for the contract first, not the full list"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.738,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.737,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.613,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.924,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 0.861,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Too long"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 0.939,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 0.835,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 0.726,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 0.872,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 0.598,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 0.723,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 0.706,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-10",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.79,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 0.842,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.632,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.603,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.624,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 0.565,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 0.788,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Too long"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 0.862,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 0.851,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Ask for the contract first, not the full list"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.558,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Don't mention rates in first email"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.759,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 0.69,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.818,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Ask for the contract first, not the full list"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Wrong borrower name"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.887,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-11",
+  "similarity": 0.571,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 0.696,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-11",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Too long"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 0.564,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 0.659,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 0.0,
+  "outcome": "rejected",
+  "note": "Wrong borrower name"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 0.665,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 0.828,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "call_summary",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "finalize_message",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lender_alert",
+  "month": "2026-12",
+  "similarity": 1.0,
+  "outcome": "approved"
+ },
+ {
+  "kind": "lead_response",
+  "month": "2026-11",
+  "similarity": 0.71,
+  "outcome": "approved",
+  "before": "Hello Marcus,\n\nThank you for reaching out to Summit Bridge Capital! We offer a wide range of loan products for real estate investors...",
+  "after": "Hi Marcus, thanks for the note on the Ormewood Park deal. Yes, we lend in Atlanta. Grab 15 minutes here and we'll go over numbers:"
+ },
+ {
+  "kind": "reminder",
+  "month": "2026-11",
+  "similarity": 0.82,
+  "outcome": "approved",
+  "before": "Dear Borrower, this is a reminder that the following documents are outstanding:",
+  "after": "Hi Angela, quick one: still need these two to keep closing on track:"
+ }
+]

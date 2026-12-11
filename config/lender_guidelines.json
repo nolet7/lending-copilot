@@ -1,0 +1,5 @@
+{
+  "_comment": "Used ONLY to flag possible issues for the loan officer. Claude never decides eligibility or pricing.",
+  "Harbor Point Capital": {"max_ltc": 0.90, "max_ltarv": 0.70, "min_experience": 1, "loan_types": ["fix_flip"], "max_term_months": 18},
+  "Keystone Builder Finance": {"max_ltc": 0.85, "max_ltarv": 0.65, "min_experience": 3, "loan_types": ["ground_up", "fix_flip"], "max_term_months": 24}
+}

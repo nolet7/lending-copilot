@@ -1,0 +1,31 @@
+{
+  "deal_id": "D-1103",
+  "transcript": "D-1103_ravi_desai_2026-12-10.txt",
+  "summary": "Ground-up duplex in Phoenix on a lot he owns free and clear ($140K basis). $460K build budget, $890K as-completed value, wants $520K over 18 months. Plans approved; permit expected in about 2 weeks. GC not chosen yet. Asked for a 10% rate; not quoted.",
+  "tasks": [
+    {"title": "Follow up on GC selection with Ravi Desai", "due": "2026-12-17"},
+    {"title": "Confirm permit issue date", "due": "2026-12-24"},
+    {"title": "Draft term sheet (pricing TBD by LO)", "due": "2026-12-12"}
+  ],
+  "received_docs": [],
+  "borrower_promised": [],
+  "fields": {
+    "borrower_name":     {"value": "Ravi Desai", "quote": "Speakers: Jordan Reyes, Ravi Desai"},
+    "entity_name":       {"value": "Desai Development LLC", "quote": "Desai Development LLC."},
+    "property_address":  {"value": "2218 West Coronado Road, Phoenix, AZ 85009", "quote": "I own a lot at 2218 West Coronado Road, Phoenix, Arizona 85009."},
+    "property_type":     {"value": "Ground-up duplex (land owned)", "quote": "I want to build a duplex."},
+    "loan_purpose":      {"value": "Construction, land owned free and clear", "quote": "it's free and clear"},
+    "purchase_price":    {"value": 140000, "quote": "I bought the land last year for $140,000"},
+    "rehab_budget":      {"value": 460000, "quote": "The construction budget is $460,000"},
+    "arv":               {"value": 890000, "quote": "the as completed value would be about $890,000"},
+    "requested_amount":  {"value": 520000, "quote": "I'd like $520,000 to cover the build and soft costs."},
+    "term_months":       {"value": 18, "quote": "18 months to be safe."},
+    "experience_count":  {"value": 3, "quote": "I've finished 3 new builds in the last two years"},
+    "target_close_date": {"value": null, "quote": "As soon as the permit's issued, I don't have a hard date."},
+    "exit_strategy":     {"value": "Refinance to DSCR and hold", "quote": "Refinance into a DSCR loan and hold both units as rentals."},
+    "permits_status":    {"value": "Plans approved; permit expected in ~2 weeks", "quote": "Plans are approved by the city. The building permit should be issued in about two weeks."},
+    "general_contractor":{"value": null, "quote": "I'm still choosing between two builders."},
+    "stated_fico":       {"value": 760, "quote": "My credit's about 760."},
+    "interest_rate":     {"value": 10, "quote": "Can you do 10% on this?"}
+  }
+}

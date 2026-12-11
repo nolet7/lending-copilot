@@ -1,0 +1,26 @@
+{
+  "deal_id": "D-1104",
+  "transcript": "D-1104_kevin_obrien_2026-12-10.txt",
+  "summary": "First-time investor, two-family in Cleveland. Price 'around ninety', rehab 'forty to forty-five', no ARV, no entity yet, wants the max. High-touch file; needs coaching before a term sheet.",
+  "tasks": [
+    {"title": "Send Kevin O'Brien comps / ARV guidance and entity setup checklist", "due": "2026-12-11"},
+    {"title": "Ask for contractor bid after weekend walkthrough", "due": "2026-12-15"}
+  ],
+  "received_docs": [],
+  "borrower_promised": [],
+  "fields": {
+    "borrower_name":     {"value": "Kevin O'Brien", "quote": "Speakers: Jordan Reyes, Kevin O'Brien"},
+    "entity_name":       {"value": null, "quote": "I'm going to set up an LLC, I haven't done it yet."},
+    "property_address":  {"value": "1457 West 98th Street, Cleveland, OH 44102", "quote": "I found a house at 1457 West 98th Street in Cleveland, Ohio 44102."},
+    "property_type":     {"value": "Two family", "quote": "Two family."},
+    "loan_purpose":      {"value": "Purchase", "quote": "still finalizing the contract"},
+    "purchase_price":    {"value": 90000, "quote": "I got it for around ninety"},
+    "rehab_budget":      {"value": 45000, "quote": "Maybe forty, forty five grand."},
+    "arv":               {"value": null, "quote": "Not really yet, I need to look at comps."},
+    "requested_amount":  {"value": null, "quote": "Whatever the max is honestly."},
+    "term_months":       {"value": 12, "quote": "twelve month term works for me"},
+    "experience_count":  {"value": 0, "quote": "I've got 0 completed projects"},
+    "target_close_date": {"value": null, "quote": "Seller wants to close by the end of the month."},
+    "exit_strategy":     {"value": "Rent or sell (undecided)", "quote": "I'd rent it out probably, or sell, depends on the market."}
+  }
+}
