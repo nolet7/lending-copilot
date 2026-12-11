@@ -13,7 +13,7 @@ import secrets
 from datetime import datetime, timedelta, timezone
 
 from . import adapters, guardrails
-from .config import OWNER_CHANNEL, SETTINGS
+from .config import SETTINGS
 from .store import Store, now_iso
 
 
@@ -24,17 +24,25 @@ def _h(s: str) -> str:
     return hashlib.sha256(s.encode()).hexdigest()
 
 
-def _notify_owner(draft_id: int, code: str, summary: str):
-    """Deliver the code ONLY to the owner: a local file the inbox reads, plus an optional private Slack DM webhook."""
-    OWNER_CHANNEL.parent.mkdir(parents=True, exist_ok=True)
-    with open(OWNER_CHANNEL, "a") as f:
-        f.write(json.dumps({"ts": now_iso(), "draft_id": draft_id, "code": code, "summary": summary}) + "\n")
-    hook = os.environ.get("OWNER_SLACK_DM_WEBHOOK")
-    if hook:
-        try:
-            adapters._post_json(hook, {"text": f"Draft #{draft_id}: {summary}\nApproval code: *{code}*"})
-        except Exception as e:  # never block drafting on a notification failure
-            print(f"owner DM failed: {e}")
+def _notify_owner(store: Store, draft_id: int, code: str, summary: str):
+    """Deliver the code ONLY to the owner: the owner_messages table (read by the approval inbox, never by
+    an MCP tool), plus a Slack DM from the bot (pilot) or a private webhook."""
+    store.x("INSERT INTO owner_messages(ts,draft_id,code,summary) VALUES(?,?,?,?)", (now_iso(), draft_id, code, summary))
+    text = f"Draft #{draft_id}: {summary}\nApproval code: *{code}*  (say \"approve {draft_id}, code {code}\")"
+    try:
+        if os.environ.get("SLACK_BOT_TOKEN") and os.environ.get("SLACK_OWNER_USER_ID"):
+            from .live import slack
+            slack.post(os.environ["SLACK_OWNER_USER_ID"], text)
+        elif os.environ.get("OWNER_SLACK_DM_WEBHOOK"):
+            adapters._post_json(os.environ["OWNER_SLACK_DM_WEBHOOK"], {"text": text})
+    except Exception as e:  # never block drafting on a notification failure
+        store.audit("copilot", "owner_notify_failed", draft_id, str(e))
+
+
+def owner_code(store: Store, draft_id: int) -> str | None:
+    """For the owner's approval inbox ONLY. Not exposed through MCP."""
+    r = store.q("SELECT code FROM owner_messages WHERE draft_id=? ORDER BY id DESC LIMIT 1", (draft_id,))
+    return r[0]["code"] if r else None
 
 
 def create_draft(store: Store, deal_id: str, kind: str, channel: str, recipient: str, body: str,
@@ -49,7 +57,7 @@ def create_draft(store: Store, deal_id: str, kind: str, channel: str, recipient:
         (deal_id, kind, risk, channel, recipient, subject, body, _h(body), json.dumps(warnings), "pending",
          "", now_iso(), created_by))
     store.x("UPDATE drafts SET code_hash=? WHERE id=?", (_h(f"{draft_id}:{code}"), draft_id))
-    _notify_owner(draft_id, code, f"{kind} for {deal_id} -> {recipient}")
+    _notify_owner(store, draft_id, code, f"{kind} for {deal_id} -> {recipient}")
     store.audit(created_by, "draft_created", draft_id, {"kind": kind, "deal": deal_id, "warnings": len(warnings)})
     return {"draft_id": draft_id, "status": "pending", "risk": risk, "warnings": warnings,
             "next": "Waiting for the owner's approval code. Read the draft aloud or show it; do not send."}

@@ -29,6 +29,8 @@ CREATE TABLE IF NOT EXISTS notes (id INTEGER PRIMARY KEY AUTOINCREMENT, deal_id 
 CREATE TABLE IF NOT EXISTS lessons (
   id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT, month TEXT, draft_id INTEGER, before TEXT, after TEXT,
   similarity REAL, outcome TEXT, note TEXT, created_at TEXT);
+-- the owner's private channel: approval codes. No MCP tool reads this table.
+CREATE TABLE IF NOT EXISTS owner_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, draft_id INTEGER, code TEXT, summary TEXT);
 CREATE TABLE IF NOT EXISTS audit (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, actor TEXT, action TEXT, ref TEXT, detail TEXT);
 """
 
@@ -41,7 +43,8 @@ class Store:
     def __init__(self, path: Path | None = None, seed: bool = True):
         STATE.mkdir(parents=True, exist_ok=True)
         self.path = path or STATE / "copilot.db"
-        self.db = sqlite3.connect(self.path)
+        self.db = sqlite3.connect(self.path, timeout=30, check_same_thread=False)
+        self.db.execute("PRAGMA journal_mode=WAL")  # required for Litestream replication in the pilot
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
         if seed and not self.db.execute("SELECT 1 FROM deals LIMIT 1").fetchone():

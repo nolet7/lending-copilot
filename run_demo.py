@@ -13,7 +13,7 @@ from datetime import date
 from pathlib import Path
 
 from copilot import approvals, learning, package, reports, requests, termsheet
-from copilot.config import DATA, OUT, OWNER_CHANNEL, SETTINGS, STATE
+from copilot.config import DATA, OUT, SETTINGS, STATE
 from copilot.guardrails import GuardrailViolation
 from copilot.store import Store
 
@@ -31,10 +31,7 @@ def say(title, *lines):
 
 
 def owner_code(draft_id):  # DEMO ONLY: plays the owner reading their private channel
-    for line in reversed(OWNER_CHANNEL.read_text().splitlines()):
-        m = json.loads(line)
-        if m["draft_id"] == draft_id:
-            return m["code"]
+    return approvals.owner_code(Store(), draft_id)
 
 
 def owner_approves(s, draft, edited=None, note=None):

@@ -42,14 +42,45 @@ def dispatch(d: dict) -> dict:
                 "payload": payload}
 
     if mode == "live":
-        if d["channel"] == "slack" and os.environ.get("SLACK_WEBHOOK_URL"):
-            status = _post_json(os.environ["SLACK_WEBHOOK_URL"], {"text": f"*{d['subject'] or d['kind']}*\n{d['final_body']}"})
-            return {"mode": "live", "slack_status": status}
-        if d["channel"] == "hubspot" and os.environ.get("HUBSPOT_TOKEN"):
-            status = _post_json("https://api.hubapi.com/crm/v3/objects/notes",
-                                {"properties": {"hs_note_body": d["final_body"], "hs_timestamp": d["decided_at"]}},
-                                {"Authorization": f"Bearer {os.environ['HUBSPOT_TOKEN']}"})
-            return {"mode": "live", "hubspot_status": status, "note": "Associate note to deal in HubSpot UI or via associations API."}
-        return {"mode": "live", "status": "no live adapter for this channel; use connector mode", "payload": payload}
+        return _live(d, payload)
 
     raise ValueError(f"unknown adapter_mode {mode}")
+
+
+def _live(d: dict, payload: dict) -> dict:
+    """Pilot / production path. Raises on failure so the draft stays 'approved' and can be retried."""
+    from .live import gmail, hubspot, slack
+    ch = d["channel"]
+    if ch == "email":
+        # Approved email lands in Gmail Drafts; the owner presses Send. Auto-send only if borrower_email_mode="send".
+        send = SETTINGS["borrower_email_mode"] == "send"
+        return {"mode": "live", "gmail": gmail.create_draft(d["recipient"], d["subject"] or "", d["final_body"], send=send)}
+    if ch == "slack":
+        return {"mode": "live", "slack": slack.post(d["recipient"], (f"*{d['subject']}*\n" if d["subject"] else "") + d["final_body"])}
+    if ch == "hubspot":
+        from .store import Store
+        deal = Store().get_deal(d["deal_id"])
+        hs_id = deal.get("hubspot_id")
+        if not hs_id:
+            raise RuntimeError(f"{d['deal_id']} has no hubspot_id. Run sync_from_hubspot first.")
+        result = {"mode": "live"}
+        try:  # structured update: {"properties": {...}, "note": "..."}
+            body = json.loads(d["final_body"])
+        except ValueError:
+            body = {"note": d["final_body"]}
+        if body.get("properties"):
+            hubspot.update_deal(hs_id, body["properties"])
+            result["updated_properties"] = list(body["properties"])
+        if body.get("note"):
+            result["note_id"] = hubspot.add_note(hs_id, body["note"])
+        return result
+    # portal / internal: no external system; keep a record
+    return dispatch_dry_run(d, payload)
+
+
+def dispatch_dry_run(d: dict, payload: dict) -> dict:
+    box = OUT / "outbox"
+    box.mkdir(parents=True, exist_ok=True)
+    path = box / f"{d['id']:04d}_{d['kind']}_{d['channel']}.json"
+    path.write_text(json.dumps(payload, indent=2))
+    return {"mode": "record", "written": str(path.name)}

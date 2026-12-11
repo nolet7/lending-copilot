@@ -12,7 +12,7 @@ os.environ["COPILOT_STATE"] = str(TMP / "state")
 os.environ["COPILOT_OUT"] = str(TMP / "out")
 
 from copilot import approvals, learning, package, reports, requests, termsheet  # noqa: E402
-from copilot.config import DATA, OWNER_CHANNEL  # noqa: E402
+from copilot.config import DATA  # noqa: E402
 from copilot.guardrails import GuardrailViolation, scan  # noqa: E402
 from copilot.store import Store  # noqa: E402
 
@@ -21,14 +21,15 @@ AS_OF = date(2026, 12, 10)
 
 @pytest.fixture()
 def s(tmp_path):
-    return Store(tmp_path / "t.db")
+    _CUR["s"] = Store(tmp_path / "t.db")
+    return _CUR["s"]
+
+
+_CUR = {}
 
 
 def code_for(draft_id):
-    for line in reversed(OWNER_CHANNEL.read_text().splitlines()):
-        m = json.loads(line)
-        if m["draft_id"] == draft_id:
-            return m["code"]
+    return approvals.owner_code(_CUR["s"], draft_id)
 
 
 def _draft(s, body="Hi Tasha, here is your request list.", kind="reminder", channel="email"):

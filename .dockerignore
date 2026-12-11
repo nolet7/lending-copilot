@@ -1,0 +1,9 @@
+.git
+state/
+out/
+secrets/
+pilot.env
+__pycache__/
+*.pyc
+.pytest_cache
+dist/

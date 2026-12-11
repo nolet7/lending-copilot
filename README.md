@@ -19,6 +19,21 @@ flowchart LR
   SCH[Scheduled tasks<br/>brief · leads · reminders · CRM · scoreboard] --> C
 ```
 
+## 🚀 Pilot branch: run it live with demo data
+This `pilot` branch connects the copilot to **real Slack, HubSpot (test account), Gmail and Google Cloud Run**, and Claude uses it as a custom connector, with your voice approvals, the 61-deal demo pipeline and every guardrail still on.
+Borrower emails become Gmail drafts addressed to **you**, and nothing is auto-sent.
+
+**Start here → [docs/PILOT_SETUP.md](docs/PILOT_SETUP.md)** (about 2 hours: Slack app, HubSpot seed, Gmail OAuth, `./deploy/cloudrun.sh`, connect Claude, a 14-day script).
+
+| Added on this branch | Purpose |
+|---|---|
+| `copilot/live/` | Slack Web API, HubSpot CRM v3 (sync, notes, property updates), Gmail drafts |
+| `mcp_server/http_app.py` | One web service: Claude connector at a secret URL, approval inbox, health check |
+| `Dockerfile`, `deploy/` | Cloud Run deploy, Secret Manager, Litestream (SQLite backed up to Cloud Storage) |
+| `scripts/seed_hubspot.py` | Loads the demo pipeline into a HubSpot test account (and removes it) |
+| `scripts/gmail_auth.py`, `scripts/check_services.py` | Gmail sign-in; preflight that tests every credential |
+| `slack/app_manifest.yaml`, `pilot.env.example` | One-paste Slack app; all settings in one file |
+
 ## The 9 steps, and what does each one
 
 | # | Workflow step | Skill | Tools / code |
@@ -49,7 +64,7 @@ Each approve, edit or reject is stored with the before and after text. Before dr
 pip install -r requirements.txt
 python scripts/make_sample_data.py   # already generated; re-run to reset
 python run_demo.py                   # all 9 steps → out/  (summary: out/DEMO_REPORT.md)
-python -m pytest -q                  # 17 guardrail + workflow tests
+python -m pytest -q                  # 23 guardrail, workflow and live-adapter tests
 ```
 Outputs: filled term sheets (`out/term_sheets/*.xlsx`), Gmail/Slack payloads (`out/outbox/`), borrower checklist page, submission package zip, daily brief script, weekly scoreboard HTML.
 

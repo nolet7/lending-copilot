@@ -3,3 +3,7 @@ out/
 __pycache__/
 *.pyc
 .env
+secrets/
+pilot.env
+dist/
+client_secret*.json

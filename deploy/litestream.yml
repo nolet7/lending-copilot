@@ -1,0 +1,7 @@
+dbs:
+  - path: /tmp/state/copilot.db
+    replicas:
+      - type: gcs
+        bucket: ${LITESTREAM_BUCKET}
+        path: copilot.db
+        sync-interval: 1s

@@ -272,6 +272,14 @@ def improvement_report() -> dict:
     return learning.improvement_report(store())
 
 
+@server.tool()
+@_safe
+def sync_from_hubspot() -> dict:
+    """Pull the latest deals from the HubSpot 'Private Lending (Copilot)' pipeline (pilot / live mode)."""
+    from copilot.live import hubspot
+    return hubspot.sync_into(store())
+
+
 def main():
     if "--http" in sys.argv:
         port = int(sys.argv[sys.argv.index("--port") + 1]) if "--port" in sys.argv else 8765

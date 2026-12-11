@@ -2,3 +2,10 @@ mcp>=1.2
 openpyxl>=3.1
 flask>=3.0
 pytest>=8
+# pilot / live
+uvicorn>=0.30
+starlette>=0.37
+a2wsgi>=1.10
+requests>=2.31
+google-auth>=2.30
+google-auth-oauthlib>=1.2
